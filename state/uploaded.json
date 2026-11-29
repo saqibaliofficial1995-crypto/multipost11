@@ -2159,6 +2159,33 @@
         "#giraffe"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "13zJQCWDFtyzsIs1L6xJhrLmV5Gs-fZYi": {
+      "drive_file_id": "13zJQCWDFtyzsIs1L6xJhrLmV5Gs-fZYi",
+      "drive_file_name": "Unforgettable Zoo Glass Encounter You Must Watch (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "aMITaJk1bOs",
+      "youtube_url": "https://youtu.be/aMITaJk1bOs",
+      "title": "Bear Reacts to Grandma at the Zoo!",
+      "uploaded_at_utc": "2026-11-29T23:21:40Z",
+      "tags": [
+        "brown bear",
+        "zoo encounter",
+        "bear and grandma",
+        "cute bear",
+        "zoo animal",
+        "wildlife interaction",
+        "bear at zoo",
+        "grandma at zoo",
+        "funny animal moments",
+        "adorable encounter",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bear",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4319,6 +4346,33 @@
         "#shorts",
         "#baby",
         "#giraffe"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "13zJQCWDFtyzsIs1L6xJhrLmV5Gs-fZYi",
+      "drive_file_name": "Unforgettable Zoo Glass Encounter You Must Watch (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "aMITaJk1bOs",
+      "youtube_url": "https://youtu.be/aMITaJk1bOs",
+      "title": "Bear Reacts to Grandma at the Zoo!",
+      "uploaded_at_utc": "2026-11-29T23:21:40Z",
+      "tags": [
+        "brown bear",
+        "zoo encounter",
+        "bear and grandma",
+        "cute bear",
+        "zoo animal",
+        "wildlife interaction",
+        "bear at zoo",
+        "grandma at zoo",
+        "funny animal moments",
+        "adorable encounter",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bear",
+        "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
