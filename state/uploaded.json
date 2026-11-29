@@ -2133,6 +2133,32 @@
         "#otter"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1vDDYGXUH2GCD20foBQRjZt2esIpBQ4LG": {
+      "drive_file_id": "1vDDYGXUH2GCD20foBQRjZt2esIpBQ4LG",
+      "drive_file_name": "When Animals Realize There's Glass Between You (Gentle Giant Snout Touch).mp4",
+      "youtube_video_id": "kCj1Tpwpa_I",
+      "youtube_url": "https://youtu.be/kCj1Tpwpa_I",
+      "title": "Baby Meets a Giraffe Face to Face at the Zoo!",
+      "uploaded_at_utc": "2026-11-29T14:35:48Z",
+      "tags": [
+        "baby meets giraffe",
+        "baby at the zoo",
+        "giraffe interaction",
+        "cute baby",
+        "zoo animals",
+        "baby and giraffe",
+        "wholesome moments",
+        "animal encounter",
+        "toddler zoo visit",
+        "cute baby reaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baby",
+        "#giraffe"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4267,6 +4293,32 @@
         "#shorts",
         "#baby",
         "#otter"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1vDDYGXUH2GCD20foBQRjZt2esIpBQ4LG",
+      "drive_file_name": "When Animals Realize There's Glass Between You (Gentle Giant Snout Touch).mp4",
+      "youtube_video_id": "kCj1Tpwpa_I",
+      "youtube_url": "https://youtu.be/kCj1Tpwpa_I",
+      "title": "Baby Meets a Giraffe Face to Face at the Zoo!",
+      "uploaded_at_utc": "2026-11-29T14:35:48Z",
+      "tags": [
+        "baby meets giraffe",
+        "baby at the zoo",
+        "giraffe interaction",
+        "cute baby",
+        "zoo animals",
+        "baby and giraffe",
+        "wholesome moments",
+        "animal encounter",
+        "toddler zoo visit",
+        "cute baby reaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baby",
+        "#giraffe"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
