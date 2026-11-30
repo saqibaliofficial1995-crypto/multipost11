@@ -2186,6 +2186,32 @@
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1CDdI_QP8JrPdhNQ8y5GmlX_G7bnpGweN": {
+      "drive_file_id": "1CDdI_QP8JrPdhNQ8y5GmlX_G7bnpGweN",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Rhino Close Staredown).mp4",
+      "youtube_video_id": "ATAzAsvJAQY",
+      "youtube_url": "https://youtu.be/ATAzAsvJAQY",
+      "title": "Baby Panda Encounter Amazes Curious Toddler at Zoo",
+      "uploaded_at_utc": "2026-11-30T17:28:40Z",
+      "tags": [
+        "pandas at zoo",
+        "baby encounters panda",
+        "toddler meets panda",
+        "cute panda video",
+        "panda glass interaction",
+        "zoo animals for kids",
+        "toddler reactions zoo",
+        "giant panda encounter",
+        "cute baby and panda",
+        "animal encounters"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#pandas",
+        "#toddler"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4373,6 +4399,32 @@
         "#shorts",
         "#bear",
         "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1CDdI_QP8JrPdhNQ8y5GmlX_G7bnpGweN",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Rhino Close Staredown).mp4",
+      "youtube_video_id": "ATAzAsvJAQY",
+      "youtube_url": "https://youtu.be/ATAzAsvJAQY",
+      "title": "Baby Panda Encounter Amazes Curious Toddler at Zoo",
+      "uploaded_at_utc": "2026-11-30T17:28:40Z",
+      "tags": [
+        "pandas at zoo",
+        "baby encounters panda",
+        "toddler meets panda",
+        "cute panda video",
+        "panda glass interaction",
+        "zoo animals for kids",
+        "toddler reactions zoo",
+        "giant panda encounter",
+        "cute baby and panda",
+        "animal encounters"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#pandas",
+        "#toddler"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
