@@ -2212,6 +2212,32 @@
         "#toddler"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1s_ehvXtwHsoQoNMyhp54W45Kosgsea3n": {
+      "drive_file_id": "1s_ehvXtwHsoQoNMyhp54W45Kosgsea3n",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Curious Gorilla Greeting).mp4",
+      "youtube_video_id": "OHn_Oa-Ht2Q",
+      "youtube_url": "https://youtu.be/OHn_Oa-Ht2Q",
+      "title": "Peacock Visit: Little Girl Meets Majestic Bird",
+      "uploaded_at_utc": "2026-12-01T07:56:22Z",
+      "tags": [
+        "peacock",
+        "kids and animals",
+        "zoo animals",
+        "child and peacock",
+        "cute kid",
+        "wildlife encounter",
+        "peacock crown",
+        "bird watching",
+        "family fun",
+        "animal interaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#peacock",
+        "#kids"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4425,6 +4451,32 @@
         "#shorts",
         "#pandas",
         "#toddler"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1s_ehvXtwHsoQoNMyhp54W45Kosgsea3n",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Curious Gorilla Greeting).mp4",
+      "youtube_video_id": "OHn_Oa-Ht2Q",
+      "youtube_url": "https://youtu.be/OHn_Oa-Ht2Q",
+      "title": "Peacock Visit: Little Girl Meets Majestic Bird",
+      "uploaded_at_utc": "2026-12-01T07:56:22Z",
+      "tags": [
+        "peacock",
+        "kids and animals",
+        "zoo animals",
+        "child and peacock",
+        "cute kid",
+        "wildlife encounter",
+        "peacock crown",
+        "bird watching",
+        "family fun",
+        "animal interaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#peacock",
+        "#kids"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
