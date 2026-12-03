@@ -2265,6 +2265,33 @@
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1RjgRjJyW_DgkZV79-kmKPbptDv8Nzdrb": {
+      "drive_file_id": "1RjgRjJyW_DgkZV79-kmKPbptDv8Nzdrb",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "Xty6pE5NqFw",
+      "youtube_url": "https://youtu.be/Xty6pE5NqFw",
+      "title": "Baby Meets Manatee at Aquarium for an Adorable Moment",
+      "uploaded_at_utc": "2026-12-03T13:54:09Z",
+      "tags": [
+        "baby meets manatee",
+        "aquarium visit",
+        "baby and manatee",
+        "cute baby reaction",
+        "aquarium animals",
+        "gentle giants",
+        "marine life with baby",
+        "baby's first aquarium",
+        "sweet animal encounter",
+        "toddler aquarium",
+        "cute moment"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baby",
+        "#manatee"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4531,6 +4558,33 @@
         "#shorts",
         "#sunbear",
         "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1RjgRjJyW_DgkZV79-kmKPbptDv8Nzdrb",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "Xty6pE5NqFw",
+      "youtube_url": "https://youtu.be/Xty6pE5NqFw",
+      "title": "Baby Meets Manatee at Aquarium for an Adorable Moment",
+      "uploaded_at_utc": "2026-12-03T13:54:09Z",
+      "tags": [
+        "baby meets manatee",
+        "aquarium visit",
+        "baby and manatee",
+        "cute baby reaction",
+        "aquarium animals",
+        "gentle giants",
+        "marine life with baby",
+        "baby's first aquarium",
+        "sweet animal encounter",
+        "toddler aquarium",
+        "cute moment"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baby",
+        "#manatee"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
