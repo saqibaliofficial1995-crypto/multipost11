@@ -2292,6 +2292,32 @@
         "#manatee"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1U15akQm-8gU5bbwbrgnCCp58p4Wwo70Q": {
+      "drive_file_id": "1U15akQm-8gU5bbwbrgnCCp58p4Wwo70Q",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Playful Water Splash).mp4",
+      "youtube_video_id": "-wtFoX10v9c",
+      "youtube_url": "https://youtu.be/-wtFoX10v9c",
+      "title": "Baby's First Meeting With a Pink Flamingo",
+      "uploaded_at_utc": "2026-12-04T09:19:41Z",
+      "tags": [
+        "baby at zoo",
+        "flamingo interaction",
+        "baby and animals",
+        "cute baby reaction",
+        "zoo animals for kids",
+        "baby laughs at flamingo",
+        "toddler zoo trip",
+        "wildlife encounter baby",
+        "cute moments",
+        "family zoo day"
+      ],
+      "hashtags": [
+        "#baby",
+        "#flamingo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4585,6 +4611,32 @@
         "#shorts",
         "#baby",
         "#manatee"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1U15akQm-8gU5bbwbrgnCCp58p4Wwo70Q",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Playful Water Splash).mp4",
+      "youtube_video_id": "-wtFoX10v9c",
+      "youtube_url": "https://youtu.be/-wtFoX10v9c",
+      "title": "Baby's First Meeting With a Pink Flamingo",
+      "uploaded_at_utc": "2026-12-04T09:19:41Z",
+      "tags": [
+        "baby at zoo",
+        "flamingo interaction",
+        "baby and animals",
+        "cute baby reaction",
+        "zoo animals for kids",
+        "baby laughs at flamingo",
+        "toddler zoo trip",
+        "wildlife encounter baby",
+        "cute moments",
+        "family zoo day"
+      ],
+      "hashtags": [
+        "#baby",
+        "#flamingo",
+        "#shorts"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
