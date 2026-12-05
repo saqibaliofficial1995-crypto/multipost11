@@ -2372,6 +2372,32 @@
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "13cI5qrO-KMl5f1GK6MfGxjlQ0LBMZIC3": {
+      "drive_file_id": "13cI5qrO-KMl5f1GK6MfGxjlQ0LBMZIC3",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "jkTfLaVIjTs",
+      "youtube_url": "https://youtu.be/jkTfLaVIjTs",
+      "title": "Baby Meets Lion Face to Face at the Zoo",
+      "uploaded_at_utc": "2026-12-05T23:29:57Z",
+      "tags": [
+        "baby meets lion",
+        "lion at zoo",
+        "baby and lion",
+        "wildlife encounter",
+        "zoo animals",
+        "baby meets wild animal",
+        "lion and baby through glass",
+        "cute baby video",
+        "zoo moments",
+        "animals and babies"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#lion",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4744,6 +4770,32 @@
       "hashtags": [
         "#shorts",
         "#toddler",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "13cI5qrO-KMl5f1GK6MfGxjlQ0LBMZIC3",
+      "drive_file_name": "When The Predator Stares Directly Into Your Eyes (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "jkTfLaVIjTs",
+      "youtube_url": "https://youtu.be/jkTfLaVIjTs",
+      "title": "Baby Meets Lion Face to Face at the Zoo",
+      "uploaded_at_utc": "2026-12-05T23:29:57Z",
+      "tags": [
+        "baby meets lion",
+        "lion at zoo",
+        "baby and lion",
+        "wildlife encounter",
+        "zoo animals",
+        "baby meets wild animal",
+        "lion and baby through glass",
+        "cute baby video",
+        "zoo moments",
+        "animals and babies"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#lion",
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
