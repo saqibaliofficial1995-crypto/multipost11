@@ -2344,6 +2344,34 @@
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1ankpXHq7do-WyfgTpJ0xwHORlLZcX7a5": {
+      "drive_file_id": "1ankpXHq7do-WyfgTpJ0xwHORlLZcX7a5",
+      "drive_file_name": "When Animals Realize There's Glass Between You (Wholesome Animal Hello).mp4",
+      "youtube_video_id": "G2zJK4rC8HY",
+      "youtube_url": "https://youtu.be/G2zJK4rC8HY",
+      "title": "Toddler Meets Tapir and Baby at the Zoo",
+      "uploaded_at_utc": "2026-12-05T14:44:37Z",
+      "tags": [
+        "toddler",
+        "zoo",
+        "tapir",
+        "baby tapir",
+        "cute toddler",
+        "kids at zoo",
+        "animal encounter",
+        "wildlife",
+        "toddler reaction",
+        "cute animals",
+        "family vlog",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#toddler",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4688,6 +4716,34 @@
       "hashtags": [
         "#shorts",
         "#flamingo",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1ankpXHq7do-WyfgTpJ0xwHORlLZcX7a5",
+      "drive_file_name": "When Animals Realize There's Glass Between You (Wholesome Animal Hello).mp4",
+      "youtube_video_id": "G2zJK4rC8HY",
+      "youtube_url": "https://youtu.be/G2zJK4rC8HY",
+      "title": "Toddler Meets Tapir and Baby at the Zoo",
+      "uploaded_at_utc": "2026-12-05T14:44:37Z",
+      "tags": [
+        "toddler",
+        "zoo",
+        "tapir",
+        "baby tapir",
+        "cute toddler",
+        "kids at zoo",
+        "animal encounter",
+        "wildlife",
+        "toddler reaction",
+        "cute animals",
+        "family vlog",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#toddler",
         "#zoo"
       ],
       "model_used": "gemini-flash-lite-latest"
