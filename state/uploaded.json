@@ -2451,6 +2451,34 @@
         "#animals"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1DpcEotqvTdGo97GFViw_ZDqaq8wLZggt": {
+      "drive_file_id": "1DpcEotqvTdGo97GFViw_ZDqaq8wLZggt",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Wholesome Animal Hello).mp4",
+      "youtube_video_id": "SWZxoCVg9BI",
+      "youtube_url": "https://youtu.be/SWZxoCVg9BI",
+      "title": "Toddler Gives Chimp a High Five Through the Glass",
+      "uploaded_at_utc": "2026-12-07T17:39:20Z",
+      "tags": [
+        "toddler and chimp",
+        "zoo encounter",
+        "chimpanzee high five",
+        "cute toddler video",
+        "animal interaction",
+        "boy meets monkey",
+        "zoo animals",
+        "wholesome moment",
+        "kids and animals",
+        "chimpanzee enclosure",
+        "baby chimp",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#toddler"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -4903,6 +4931,34 @@
         "#shorts",
         "#wolf",
         "#animals"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1DpcEotqvTdGo97GFViw_ZDqaq8wLZggt",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Wholesome Animal Hello).mp4",
+      "youtube_video_id": "SWZxoCVg9BI",
+      "youtube_url": "https://youtu.be/SWZxoCVg9BI",
+      "title": "Toddler Gives Chimp a High Five Through the Glass",
+      "uploaded_at_utc": "2026-12-07T17:39:20Z",
+      "tags": [
+        "toddler and chimp",
+        "zoo encounter",
+        "chimpanzee high five",
+        "cute toddler video",
+        "animal interaction",
+        "boy meets monkey",
+        "zoo animals",
+        "wholesome moment",
+        "kids and animals",
+        "chimpanzee enclosure",
+        "baby chimp",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#toddler"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
