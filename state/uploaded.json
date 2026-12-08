@@ -2531,6 +2531,34 @@
         "#shorts"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "18FNtGGM6llEteooNBYM7W_w6il_TfWac": {
+      "drive_file_id": "18FNtGGM6llEteooNBYM7W_w6il_TfWac",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Precious Child Wonder).mp4",
+      "youtube_video_id": "Z4jT65UmvSY",
+      "youtube_url": "https://youtu.be/Z4jT65UmvSY",
+      "title": "Orangutan Mother and Baby Meet Zoo Visitor",
+      "uploaded_at_utc": "2026-12-08T18:29:23Z",
+      "tags": [
+        "orangutan",
+        "zoo encounter",
+        "baby orangutan",
+        "wildlife",
+        "animal friendship",
+        "zoo animals",
+        "heartwarming",
+        "cute animals",
+        "primate",
+        "nature"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#orangutan",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch as this curious orangutan swings over to introduce her precious newborn to an adoring visitor. It is a heartwarming moment of pure connection that showcases the incredible gentleness of these majestic animals.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5065,6 +5093,34 @@
         "#shorts"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "18FNtGGM6llEteooNBYM7W_w6il_TfWac",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Precious Child Wonder).mp4",
+      "youtube_video_id": "Z4jT65UmvSY",
+      "youtube_url": "https://youtu.be/Z4jT65UmvSY",
+      "title": "Orangutan Mother and Baby Meet Zoo Visitor",
+      "uploaded_at_utc": "2026-12-08T18:29:23Z",
+      "tags": [
+        "orangutan",
+        "zoo encounter",
+        "baby orangutan",
+        "wildlife",
+        "animal friendship",
+        "zoo animals",
+        "heartwarming",
+        "cute animals",
+        "primate",
+        "nature"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#orangutan",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch as this curious orangutan swings over to introduce her precious newborn to an adoring visitor. It is a heartwarming moment of pure connection that showcases the incredible gentleness of these majestic animals.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
 }
