@@ -121,6 +121,10 @@ def run_pipeline(dry_run=False, max_uploads=1, config_path="config.json"):
                     orig_audio_vol=float(story_cfg.get("original_audio_volume", 0.16)),
                     vo_audio_vol=float(story_cfg.get("voiceover_volume", 1.28)),
                     base_tempo=float(story_cfg.get("base_tempo", 1.05)),
+                    pitch_shift=float(story_cfg.get("pitch_shift", 1.03)),
+                    studio_eq=bool(story_cfg.get("studio_eq", True)),
+                    highlight_color=story_cfg.get("highlight_color", "&H0000E5FF&"),
+                    font_size=int(story_cfg.get("font_size", 60)),
                     gemini_key=gemini_key,
                     groq_key=os.environ.get("GROQ_API_KEY", "").strip(),
                 )

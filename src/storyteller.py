@@ -233,12 +233,19 @@ def _esc_ass(text):
     return text.replace("\\", "\\\\").replace("{", "\\{").replace("}", "\\}")
 
 
-def build_ass_subtitles(word_events, out_ass_path, video_duration, watermark="@zoewhitley"):
+def build_ass_subtitles(
+    word_events,
+    out_ass_path,
+    video_duration,
+    watermark="@zoewhitley",
+    highlight_color="&H0000E5FF&",
+    font_size=60,
+):
     """
-    Creates viral Shorts-style 2-3 word chunk ASS subtitles with active-word golden highlight,
+    Creates viral Shorts-style 2-3 word chunk ASS subtitles with active-word highlight,
     plus a subtle semi-transparent channel watermark in the safe top zone.
     """
-    header = """[Script Info]
+    header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -247,7 +254,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Caption,DejaVu Sans,60,&H00FFFFFF,&H0000D7FF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,6,2,2,90,90,410,1
+Style: Caption,DejaVu Sans,{int(font_size)},&H00FFFFFF,{highlight_color},&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,6,2,2,90,90,410,1
 Style: Watermark,DejaVu Sans,32,&H66FFFFFF,&H66FFFFFF,&H77000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,1,8,40,40,120,1
 
 [Events]
@@ -291,7 +298,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             for j, wev in enumerate(chunk):
                 wtxt = _esc_ass(wev["word"].upper())
                 if j == i:
-                    parts.append(r"{\c&H0000E5FF&\fscx108\fscy108}" + wtxt + r"{\c&H00FFFFFF&\fscx100\fscy100}")
+                    parts.append("{\\c" + highlight_color + "\\fscx108\\fscy108}" + wtxt + r"{\c&H00FFFFFF&\fscx100\fscy100}")
                 else:
                     parts.append(wtxt)
 
@@ -313,6 +320,10 @@ def apply_storytelling_edit(
     orig_audio_vol=0.16,
     vo_audio_vol=1.28,
     base_tempo=1.05,
+    pitch_shift=1.03,
+    studio_eq=True,
+    highlight_color="&H0000E5FF&",
+    font_size=60,
     gemini_key=None,
     groq_key=None,
     style_prompt=None,
@@ -383,7 +394,14 @@ def apply_storytelling_edit(
             for w in word_events
         ]
 
-        build_ass_subtitles(adj_words, ass_path, video_duration, watermark=watermark)
+        build_ass_subtitles(
+            adj_words,
+            ass_path,
+            video_duration,
+            watermark=watermark,
+            highlight_color=highlight_color,
+            font_size=font_size,
+        )
 
         os.makedirs(os.path.dirname(os.path.abspath(output_video_path)), exist_ok=True)
 
@@ -396,11 +414,30 @@ def apply_storytelling_edit(
         )
 
         delay_ms = int(delay_s * 1000)
-        vo_chain = (
-            f"[1:a]atempo={tempo:.3f},adelay={delay_ms}|{delay_ms},volume={vo_audio_vol}[vo]"
-            if tempo > 1.01
-            else f"[1:a]adelay={delay_ms}|{delay_ms},volume={vo_audio_vol}[vo]"
-        )
+        vo_filters = ["aresample=24000"]
+        p_shift = max(0.92, min(1.08, float(pitch_shift or 1.0)))
+        if abs(p_shift - 1.0) > 0.002:
+            new_sr = int(round(24000 * p_shift))
+            vo_filters.append(f"asetrate={new_sr}")
+            vo_filters.append("aresample=24000")
+            eff_atempo = max(0.85, min(1.35, tempo / p_shift))
+        else:
+            eff_atempo = tempo
+
+        if abs(eff_atempo - 1.0) > 0.005:
+            vo_filters.append(f"atempo={eff_atempo:.4f}")
+
+        if studio_eq:
+            vo_filters.extend([
+                "highpass=f=85",
+                "equalizer=f=220:t=q:w=1.2:g=2.5",
+                "equalizer=f=4800:t=q:w=1.5:g=2.0",
+                "acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120",
+            ])
+
+        vo_filters.append(f"adelay={delay_ms}|{delay_ms}")
+        vo_filters.append(f"volume={vo_audio_vol}")
+        vo_chain = f"[1:a]{','.join(vo_filters)}[vo]"
 
         if has_orig_audio:
             af = (

@@ -10,6 +10,10 @@
     "enabled": true,
     "voice": "Aoede",
     "base_tempo": 1.05,
+    "pitch_shift": 1.03,
+    "studio_eq": true,
+    "highlight_color": "&H0000E5FF&",
+    "font_size": 60,
     "watermark": "@zoewhitley",
     "original_audio_volume": 0.16,
     "voiceover_volume": 1.28
