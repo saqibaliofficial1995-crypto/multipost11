@@ -1,4 +1,4 @@
-﻿import os
+import os
 import sys
 import re
 import json
@@ -240,6 +240,15 @@ def validate_metadata(meta, duration_seconds=None):
         raise ValueError(f"Hashtags count is {len(cleaned_hashtags)}, must be exactly 3.")
 
     meta["hashtags"] = cleaned_hashtags
+
+    # Commentary script validation (when storytelling enabled)
+    script = meta.get("commentary_script", "")
+    if isinstance(script, str):
+        script = script.strip()
+        meta["commentary_script"] = script
+    if not script or len(script.split()) < 8:
+        raise ValueError(f"commentary_script is missing or too short ({len(str(script).split())} words).")
+
     return True
 
 def generate_video_metadata(video_path, api_key, duration_seconds=60):
@@ -248,6 +257,9 @@ def generate_video_metadata(video_path, api_key, duration_seconds=60):
 
     is_short = (duration_seconds is not None and duration_seconds <= 60.0)
     shorts_instruction = "Must include '#shorts' in hashtags because video is under 60 seconds." if is_short else ""
+    dur = float(duration_seconds) if (duration_seconds and duration_seconds > 2) else 15.0
+    min_words = max(16, int(dur * 1.9))
+    max_words = max(min_words + 6, min(120, int(dur * 2.5)))
 
     prompt = f"""Watch the video frames and listen to the audio carefully. Do NOT use the video filename to guess content.
 Return ONLY a raw JSON object. No markdown, no code fences, no explanation text before or after.
@@ -260,6 +272,12 @@ Perform this exact analysis:
 5. Description: First 2 lines must be an intriguing hook, followed by a brief summary.
 6. 10 to 15 relevant SEO tags (comma joined length under 460 chars).
 7. Exactly 3 relevant hashtags. {shorts_instruction}
+8. Original Storytelling / Commentary Narration Script ("commentary_script"):
+   - Write an original, warm, human-sounding English storytelling voiceover tailored to THIS exact {dur:.1f}-second video.
+   - STRICT word count: between {min_words} and {max_words} words so it fits naturally within {dur:.1f} seconds.
+   - Start with an immediate hook about what is happening on screen, add genuine narrative commentary or a fascinating observation about the moment/animal behavior, and end with a memorable closing line.
+   - NEVER use robotic openers like "In this video", "Welcome back", or "Today we see".
+   - Plain spoken English ONLY: NO emojis, NO hashtags, NO stage directions or brackets.
 
 Required JSON structure:
 {{
@@ -267,9 +285,10 @@ Required JSON structure:
   "language": "en",
   "category_id": "22",
   "title": "Keyword First: Engaging Short Title",
-  "description": "Hook line 1\nHook line 2\nDetailed summary...",
+  "description": "Hook line 1\\nHook line 2\\nDetailed summary...",
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7", "tag8", "tag9", "tag10"],
-  "hashtags": ["#tag1", "#tag2", "#tag3"]
+  "hashtags": ["#tag1", "#tag2", "#tag3"],
+  "commentary_script": "Natural engaging storytelling voiceover script matching the video..."
 }}"""
 
     max_validation_attempts = 4

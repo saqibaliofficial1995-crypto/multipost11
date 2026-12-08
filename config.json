@@ -5,5 +5,13 @@
   "max_uploads_per_run": 1,
   "drive_folder_id": "1d3WNdfdbYn0Jdxq9XICOrlC61FNpShME",
   "ai_provider": "gemini",
-  "model": "gemini-flash-lite-latest"
+  "model": "gemini-flash-lite-latest",
+  "storytelling": {
+    "enabled": true,
+    "voice": "Aoede",
+    "base_tempo": 1.05,
+    "watermark": "@zoewhitley",
+    "original_audio_volume": 0.16,
+    "voiceover_volume": 1.28
+  }
 }

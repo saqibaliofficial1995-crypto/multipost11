@@ -9,6 +9,7 @@ from src.auth import get_access_token, get_gemini_api_key
 from src.drive_client import list_pending_videos, download_video, get_or_create_uploaded_folder, move_to_uploaded
 from src.normalize import get_video_duration, normalize_video
 from src.llm_meta import generate_video_metadata
+from src.storyteller import apply_storytelling_edit
 from src.yt_client import upload_video_resumable
 
 def load_config(config_path="config.json"):
@@ -96,14 +97,34 @@ def run_pipeline(dry_run=False, max_uploads=1, config_path="config.json"):
         print(f"\n--- Processing: {file_name} ({file_id}) ---", flush=True)
 
         local_path = os.path.join(temp_dir, file_name)
+        edited_path = os.path.join(temp_dir, f"narrated_{file_name}")
+        upload_path = local_path
+        story_info = None
         try:
             print(f"[download] Downloading {file_name} from Drive...", flush=True)
             download_video(session, file_id, local_path)
             duration = get_video_duration(local_path)
             print(f"[video] Detected duration: {duration:.1f}s", flush=True)
 
-            print("[gemini] Analyzing video with Gemini for metadata...", flush=True)
+            print("[gemini] Analyzing video with Gemini for metadata & storytelling script...", flush=True)
             meta = generate_video_metadata(local_path, gemini_key, duration_seconds=duration)
+
+            story_cfg = config.get("storytelling", {})
+            if story_cfg.get("enabled", False) and meta.get("commentary_script"):
+                print(f"[storyteller] Script: {meta['commentary_script']}", flush=True)
+                story_info = apply_storytelling_edit(
+                    input_video_path=local_path,
+                    output_video_path=edited_path,
+                    commentary_script=meta["commentary_script"],
+                    voice=story_cfg.get("voice", "Aoede"),
+                    watermark=story_cfg.get("watermark", "@zoewhitley"),
+                    orig_audio_vol=float(story_cfg.get("original_audio_volume", 0.16)),
+                    vo_audio_vol=float(story_cfg.get("voiceover_volume", 1.28)),
+                    base_tempo=float(story_cfg.get("base_tempo", 1.05)),
+                    gemini_key=gemini_key,
+                    groq_key=os.environ.get("GROQ_API_KEY", "").strip(),
+                )
+                upload_path = edited_path
 
             if dry_run:
                 print(f"[dry_run] === DRY RUN SIMULATION SUCCESSFUL ===", flush=True)
@@ -112,13 +133,16 @@ def run_pipeline(dry_run=False, max_uploads=1, config_path="config.json"):
                 print(f"[dry_run] Char count: {len(meta.get('title', ''))}", flush=True)
                 print(f"[dry_run] Tag count: {len(meta.get('tags', []))}", flush=True)
                 print(f"[dry_run] Hashtags: {' '.join(meta.get('hashtags', []))}", flush=True)
+                print(f"[dry_run] Commentary: {meta.get('commentary_script')}", flush=True)
+                if story_info:
+                    print(f"[dry_run] Narrated Video: {story_info}", flush=True)
                 print(f"[dry_run] Path: {meta.get('path')}", flush=True)
                 print(f"[dry_run] Model: {meta.get('model_used')}", flush=True)
                 print(f"[dry_run] Gemini file id: {meta.get('gemini_file_id')}", flush=True)
                 print(f"[dry_run] Skipping YouTube upload and Drive move.", flush=True)
             else:
                 print("[live] Uploading video to YouTube...", flush=True)
-                yt_result = upload_video_resumable(local_path, meta, access_token, config)
+                yt_result = upload_video_resumable(upload_path, meta, access_token, config)
                 video_id = yt_result["video_id"]
                 video_url = yt_result["video_url"]
 
@@ -136,7 +160,9 @@ def run_pipeline(dry_run=False, max_uploads=1, config_path="config.json"):
                     "uploaded_at_utc": utc_now,
                     "tags": meta.get("tags"),
                     "hashtags": meta.get("hashtags"),
-                    "model_used": meta.get("model_used")
+                    "model_used": meta.get("model_used"),
+                    "commentary_script": meta.get("commentary_script"),
+                    "storytelling_voice": story_info.get("voice_used") if story_info else None,
                 }
                 state["items"][file_id] = entry
                 state["history"].append(entry)
@@ -144,11 +170,12 @@ def run_pipeline(dry_run=False, max_uploads=1, config_path="config.json"):
                 print(f"[state] Saved upload state for {file_id} -> {video_id}", flush=True)
 
         finally:
-            if os.path.exists(local_path):
-                try:
-                    os.remove(local_path)
-                except Exception:
-                    pass
+            for p in (local_path, edited_path):
+                if os.path.exists(p):
+                    try:
+                        os.remove(p)
+                    except Exception:
+                        pass
 
     if os.path.exists(temp_dir):
         try:
