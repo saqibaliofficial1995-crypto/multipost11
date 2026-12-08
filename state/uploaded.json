@@ -2505,6 +2505,32 @@
         "#walrus"
       ],
       "model_used": "gemini-flash-lite-latest"
+    },
+    "1P-wQ_EmFL0pmM-_q96DDp8YropAg5g1Y": {
+      "drive_file_id": "1P-wQ_EmFL0pmM-_q96DDp8YropAg5g1Y",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Breathtaking Ocean Life).mp4",
+      "youtube_video_id": "RWVnFQHjrSg",
+      "youtube_url": "https://youtu.be/RWVnFQHjrSg",
+      "title": "Elderly Man Meets a Mother Moose and Her Cute Baby",
+      "uploaded_at_utc": "2026-12-08T17:15:48Z",
+      "tags": [
+        "moose",
+        "baby moose",
+        "calf",
+        "wildlife",
+        "animal encounter",
+        "elderly man",
+        "nature",
+        "cute animals",
+        "moose and baby",
+        "wildlife viewing"
+      ],
+      "hashtags": [
+        "#moose",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest"
     }
   },
   "history": [
@@ -5011,6 +5037,32 @@
         "#shorts",
         "#baby",
         "#walrus"
+      ],
+      "model_used": "gemini-flash-lite-latest"
+    },
+    {
+      "drive_file_id": "1P-wQ_EmFL0pmM-_q96DDp8YropAg5g1Y",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Breathtaking Ocean Life).mp4",
+      "youtube_video_id": "RWVnFQHjrSg",
+      "youtube_url": "https://youtu.be/RWVnFQHjrSg",
+      "title": "Elderly Man Meets a Mother Moose and Her Cute Baby",
+      "uploaded_at_utc": "2026-12-08T17:15:48Z",
+      "tags": [
+        "moose",
+        "baby moose",
+        "calf",
+        "wildlife",
+        "animal encounter",
+        "elderly man",
+        "nature",
+        "cute animals",
+        "moose and baby",
+        "wildlife viewing"
+      ],
+      "hashtags": [
+        "#moose",
+        "#wildlife",
+        "#shorts"
       ],
       "model_used": "gemini-flash-lite-latest"
     }
