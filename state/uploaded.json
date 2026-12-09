@@ -2559,6 +2559,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch as this curious orangutan swings over to introduce her precious newborn to an adoring visitor. It is a heartwarming moment of pure connection that showcases the incredible gentleness of these majestic animals.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "181-pwzVwQd0Pm-t3qSs9mfGdT3r5JqTR": {
+      "drive_file_id": "181-pwzVwQd0Pm-t3qSs9mfGdT3r5JqTR",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Cute Monkey Wave).mp4",
+      "youtube_video_id": "xLnO2NNFgLQ",
+      "youtube_url": "https://youtu.be/xLnO2NNFgLQ",
+      "title": "Okapi Encounter: Little Girl Meets Rare Forest Giraffe",
+      "uploaded_at_utc": "2026-12-09T02:56:19Z",
+      "tags": [
+        "okapi",
+        "zoo encounter",
+        "animals",
+        "wildlife",
+        "kids at zoo",
+        "rare animals",
+        "forest giraffe",
+        "cute baby animal",
+        "nature",
+        "zoo animals",
+        "family friendly"
+      ],
+      "hashtags": [
+        "#okapi",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at those soulful eyes and striking stripes. This little explorer gets a magical up close visit with a rare okapi and its precious baby, making wildlife memories that will last a lifetime.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5120,6 +5149,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch as this curious orangutan swings over to introduce her precious newborn to an adoring visitor. It is a heartwarming moment of pure connection that showcases the incredible gentleness of these majestic animals.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "181-pwzVwQd0Pm-t3qSs9mfGdT3r5JqTR",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Cute Monkey Wave).mp4",
+      "youtube_video_id": "xLnO2NNFgLQ",
+      "youtube_url": "https://youtu.be/xLnO2NNFgLQ",
+      "title": "Okapi Encounter: Little Girl Meets Rare Forest Giraffe",
+      "uploaded_at_utc": "2026-12-09T02:56:19Z",
+      "tags": [
+        "okapi",
+        "zoo encounter",
+        "animals",
+        "wildlife",
+        "kids at zoo",
+        "rare animals",
+        "forest giraffe",
+        "cute baby animal",
+        "nature",
+        "zoo animals",
+        "family friendly"
+      ],
+      "hashtags": [
+        "#okapi",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at those soulful eyes and striking stripes. This little explorer gets a magical up close visit with a rare okapi and its precious baby, making wildlife memories that will last a lifetime.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
