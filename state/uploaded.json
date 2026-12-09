@@ -2588,6 +2588,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at those soulful eyes and striking stripes. This little explorer gets a magical up close visit with a rare okapi and its precious baby, making wildlife memories that will last a lifetime.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1XL7MgHAfWBSRynI7HZNGb8jZo8CX7gV4": {
+      "drive_file_id": "1XL7MgHAfWBSRynI7HZNGb8jZo8CX7gV4",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "z5xIkkPYwAA",
+      "youtube_url": "https://youtu.be/z5xIkkPYwAA",
+      "title": "Toddler Meets Gentle Giant Manatee at Aquarium",
+      "uploaded_at_utc": "2026-12-09T19:29:05Z",
+      "tags": [
+        "manatee",
+        "aquarium",
+        "toddler",
+        "cute moments",
+        "animal encounter",
+        "wildlife",
+        "gentle giant",
+        "kids and animals",
+        "aquarium visit",
+        "baby manatee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#manatee",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this little boy as a massive manatee and its baby swim right up to the glass. Sharing such a magical moment with these gentle giants is something he will never forget.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5178,6 +5206,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at those soulful eyes and striking stripes. This little explorer gets a magical up close visit with a rare okapi and its precious baby, making wildlife memories that will last a lifetime.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1XL7MgHAfWBSRynI7HZNGb8jZo8CX7gV4",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "z5xIkkPYwAA",
+      "youtube_url": "https://youtu.be/z5xIkkPYwAA",
+      "title": "Toddler Meets Gentle Giant Manatee at Aquarium",
+      "uploaded_at_utc": "2026-12-09T19:29:05Z",
+      "tags": [
+        "manatee",
+        "aquarium",
+        "toddler",
+        "cute moments",
+        "animal encounter",
+        "wildlife",
+        "gentle giant",
+        "kids and animals",
+        "aquarium visit",
+        "baby manatee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#manatee",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this little boy as a massive manatee and its baby swim right up to the glass. Sharing such a magical moment with these gentle giants is something he will never forget.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
