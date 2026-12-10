@@ -2616,6 +2616,36 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this little boy as a massive manatee and its baby swim right up to the glass. Sharing such a magical moment with these gentle giants is something he will never forget.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1jR0s0KWXtf2vGrzriLDM625MdmZ6olg_": {
+      "drive_file_id": "1jR0s0KWXtf2vGrzriLDM625MdmZ6olg_",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Heartwarming Grandma Greeting).mp4",
+      "youtube_video_id": "NwpjkQO-viA",
+      "youtube_url": "https://youtu.be/NwpjkQO-viA",
+      "title": "Elephant Meetup: Little Girl Greets Gentle Giants",
+      "uploaded_at_utc": "2026-12-10T21:26:30Z",
+      "tags": [
+        "elephant encounter",
+        "baby elephant",
+        "zoo animals",
+        "girl meets elephant",
+        "wildlife moments",
+        "cute animals",
+        "elephant interaction",
+        "zoo visit",
+        "animal magic",
+        "kids and animals",
+        "gentle giants",
+        "family friendly"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch this magical moment as a young girl greets a magnificent elephant through the glass. To her absolute joy, a tiny baby elephant steps forward to join in, making this zoo encounter truly unforgettable.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5234,6 +5264,36 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this little boy as a massive manatee and its baby swim right up to the glass. Sharing such a magical moment with these gentle giants is something he will never forget.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1jR0s0KWXtf2vGrzriLDM625MdmZ6olg_",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Heartwarming Grandma Greeting).mp4",
+      "youtube_video_id": "NwpjkQO-viA",
+      "youtube_url": "https://youtu.be/NwpjkQO-viA",
+      "title": "Elephant Meetup: Little Girl Greets Gentle Giants",
+      "uploaded_at_utc": "2026-12-10T21:26:30Z",
+      "tags": [
+        "elephant encounter",
+        "baby elephant",
+        "zoo animals",
+        "girl meets elephant",
+        "wildlife moments",
+        "cute animals",
+        "elephant interaction",
+        "zoo visit",
+        "animal magic",
+        "kids and animals",
+        "gentle giants",
+        "family friendly"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch this magical moment as a young girl greets a magnificent elephant through the glass. To her absolute joy, a tiny baby elephant steps forward to join in, making this zoo encounter truly unforgettable.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
