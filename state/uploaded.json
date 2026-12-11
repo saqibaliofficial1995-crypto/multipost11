@@ -2646,6 +2646,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch this magical moment as a young girl greets a magnificent elephant through the glass. To her absolute joy, a tiny baby elephant steps forward to join in, making this zoo encounter truly unforgettable.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1sMiOgAWkt0beXEE5jTBBx_4AdUK0GCo7": {
+      "drive_file_id": "1sMiOgAWkt0beXEE5jTBBx_4AdUK0GCo7",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Pure Joy Reaction).mp4",
+      "youtube_video_id": "6gFxj-1jmTg",
+      "youtube_url": "https://youtu.be/6gFxj-1jmTg",
+      "title": "Penguin Comes Right Up to Boy at Zoo",
+      "uploaded_at_utc": "2026-12-11T22:28:45Z",
+      "tags": [
+        "penguin",
+        "zoo",
+        "kids and animals",
+        "cute animal moments",
+        "penguin encounter",
+        "toddler at zoo",
+        "wildlife interaction",
+        "animal friendship",
+        "happy kid",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#penguin",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at that curious penguin waddling right over to meet his little friend. It is pure magic watching animals and kids connect through the glass, sharing a moment neither one will ever forget.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5294,6 +5322,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch this magical moment as a young girl greets a magnificent elephant through the glass. To her absolute joy, a tiny baby elephant steps forward to join in, making this zoo encounter truly unforgettable.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1sMiOgAWkt0beXEE5jTBBx_4AdUK0GCo7",
+      "drive_file_name": "When You Look Up And See This At The Zoo Glass (Pure Joy Reaction).mp4",
+      "youtube_video_id": "6gFxj-1jmTg",
+      "youtube_url": "https://youtu.be/6gFxj-1jmTg",
+      "title": "Penguin Comes Right Up to Boy at Zoo",
+      "uploaded_at_utc": "2026-12-11T22:28:45Z",
+      "tags": [
+        "penguin",
+        "zoo",
+        "kids and animals",
+        "cute animal moments",
+        "penguin encounter",
+        "toddler at zoo",
+        "wildlife interaction",
+        "animal friendship",
+        "happy kid",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#penguin",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at that curious penguin waddling right over to meet his little friend. It is pure magic watching animals and kids connect through the glass, sharing a moment neither one will ever forget.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
