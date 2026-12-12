@@ -2674,6 +2674,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at that curious penguin waddling right over to meet his little friend. It is pure magic watching animals and kids connect through the glass, sharing a moment neither one will ever forget.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "13Onh8T9Ek5JeDseamITgBnjS1FXkFvKn": {
+      "drive_file_id": "13Onh8T9Ek5JeDseamITgBnjS1FXkFvKn",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Majestic Predator Eye Contact).mp4",
+      "youtube_video_id": "-2uBdn_Y-RM",
+      "youtube_url": "https://youtu.be/-2uBdn_Y-RM",
+      "title": "Alligator Encounter: Giant Reptile Approaches Glass Up Close",
+      "uploaded_at_utc": "2026-12-12T21:06:42Z",
+      "tags": [
+        "alligator",
+        "crocodile",
+        "zoo animals",
+        "reptile encounter",
+        "giant alligator",
+        "wildlife",
+        "zoo visit",
+        "animal behavior",
+        "reptiles",
+        "nature"
+      ],
+      "hashtags": [
+        "#alligator",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at that gentle giant slowly crawling forward to check out the visitor right through the glass. And here comes another one joining in too. That is such an amazing up close encounter with these incredible creatures.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5350,6 +5378,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at that curious penguin waddling right over to meet his little friend. It is pure magic watching animals and kids connect through the glass, sharing a moment neither one will ever forget.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "13Onh8T9Ek5JeDseamITgBnjS1FXkFvKn",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Majestic Predator Eye Contact).mp4",
+      "youtube_video_id": "-2uBdn_Y-RM",
+      "youtube_url": "https://youtu.be/-2uBdn_Y-RM",
+      "title": "Alligator Encounter: Giant Reptile Approaches Glass Up Close",
+      "uploaded_at_utc": "2026-12-12T21:06:42Z",
+      "tags": [
+        "alligator",
+        "crocodile",
+        "zoo animals",
+        "reptile encounter",
+        "giant alligator",
+        "wildlife",
+        "zoo visit",
+        "animal behavior",
+        "reptiles",
+        "nature"
+      ],
+      "hashtags": [
+        "#alligator",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at that gentle giant slowly crawling forward to check out the visitor right through the glass. And here comes another one joining in too. That is such an amazing up close encounter with these incredible creatures.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
