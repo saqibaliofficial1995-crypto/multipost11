@@ -2702,6 +2702,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at that gentle giant slowly crawling forward to check out the visitor right through the glass. And here comes another one joining in too. That is such an amazing up close encounter with these incredible creatures.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1LNZb01yE0rBBrfhwxW55v5mywnks3yRl": {
+      "drive_file_id": "1LNZb01yE0rBBrfhwxW55v5mywnks3yRl",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Friendly Beluga Smile).mp4",
+      "youtube_video_id": "b5uKfzeSvi8",
+      "youtube_url": "https://youtu.be/b5uKfzeSvi8",
+      "title": "Polar bear greets elderly man at zoo exhibit",
+      "uploaded_at_utc": "2026-12-13T20:25:55Z",
+      "tags": [
+        "polar bear",
+        "zoo encounter",
+        "animal interaction",
+        "elderly man",
+        "wildlife",
+        "cute animals",
+        "zoo animals",
+        "bear encounter",
+        "heartwarming moment",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#polarbear",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This elderly visitor gets the surprise of a lifetime when a giant polar bear walks right up to the glass to greet him, standing tall and sharing a remarkably gentle moment with his newest admirer.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5406,6 +5434,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at that gentle giant slowly crawling forward to check out the visitor right through the glass. And here comes another one joining in too. That is such an amazing up close encounter with these incredible creatures.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1LNZb01yE0rBBrfhwxW55v5mywnks3yRl",
+      "drive_file_name": "Wild Animal Gets Shockingly Close To The Glass (Friendly Beluga Smile).mp4",
+      "youtube_video_id": "b5uKfzeSvi8",
+      "youtube_url": "https://youtu.be/b5uKfzeSvi8",
+      "title": "Polar bear greets elderly man at zoo exhibit",
+      "uploaded_at_utc": "2026-12-13T20:25:55Z",
+      "tags": [
+        "polar bear",
+        "zoo encounter",
+        "animal interaction",
+        "elderly man",
+        "wildlife",
+        "cute animals",
+        "zoo animals",
+        "bear encounter",
+        "heartwarming moment",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#polarbear",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This elderly visitor gets the surprise of a lifetime when a giant polar bear walks right up to the glass to greet him, standing tall and sharing a remarkably gentle moment with his newest admirer.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
