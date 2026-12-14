@@ -2730,6 +2730,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This elderly visitor gets the surprise of a lifetime when a giant polar bear walks right up to the glass to greet him, standing tall and sharing a remarkably gentle moment with his newest admirer.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "16wWvtTGbmWjPC-bPcF0pv9ZOCkMSkL_r": {
+      "drive_file_id": "16wWvtTGbmWjPC-bPcF0pv9ZOCkMSkL_r",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Playful Water Splash).mp4",
+      "youtube_video_id": "r8Lll8vdLdU",
+      "youtube_url": "https://youtu.be/r8Lll8vdLdU",
+      "title": "Elephant Greets Boy Face-to-Face at Zoo",
+      "uploaded_at_utc": "2026-12-14T23:33:05Z",
+      "tags": [
+        "elephant",
+        "zoo",
+        "kids",
+        "animals",
+        "wildlife",
+        "cute",
+        "elephant encounter",
+        "toddler",
+        "zoo visit",
+        "elephant trunk"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A little boy greets an elephant at the zoo, and to his absolute delight, the gentle giant walks right up to the glass for an unforgettable face-to-face encounter filled with pure wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5462,6 +5490,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This elderly visitor gets the surprise of a lifetime when a giant polar bear walks right up to the glass to greet him, standing tall and sharing a remarkably gentle moment with his newest admirer.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "16wWvtTGbmWjPC-bPcF0pv9ZOCkMSkL_r",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Playful Water Splash).mp4",
+      "youtube_video_id": "r8Lll8vdLdU",
+      "youtube_url": "https://youtu.be/r8Lll8vdLdU",
+      "title": "Elephant Greets Boy Face-to-Face at Zoo",
+      "uploaded_at_utc": "2026-12-14T23:33:05Z",
+      "tags": [
+        "elephant",
+        "zoo",
+        "kids",
+        "animals",
+        "wildlife",
+        "cute",
+        "elephant encounter",
+        "toddler",
+        "zoo visit",
+        "elephant trunk"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A little boy greets an elephant at the zoo, and to his absolute delight, the gentle giant walks right up to the glass for an unforgettable face-to-face encounter filled with pure wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
