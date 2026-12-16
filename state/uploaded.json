@@ -2758,6 +2758,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A little boy greets an elephant at the zoo, and to his absolute delight, the gentle giant walks right up to the glass for an unforgettable face-to-face encounter filled with pure wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1oyU7josxjHzHVrb2BUU0D_9itMDoepdt": {
+      "drive_file_id": "1oyU7josxjHzHVrb2BUU0D_9itMDoepdt",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Safari Barrier Surprise).mp4",
+      "youtube_video_id": "nuerqur8VYA",
+      "youtube_url": "https://youtu.be/nuerqur8VYA",
+      "title": "Anteater Encounters: Grandma Meets a Gentle Giant",
+      "uploaded_at_utc": "2026-12-16T01:37:17Z",
+      "tags": [
+        "anteater",
+        "zoo encounter",
+        "cute animals",
+        "grandma and animal",
+        "wildlife interaction",
+        "animal lovers",
+        "zoo visit",
+        "sweet moments",
+        "giant anteater",
+        "happy grandmother"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#anteater",
+        "#animallovers"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this gentle giant stroll right up to the glass. With that magnificent snout and curious gaze, it shares a heartwarming moment of wonder with a delighted visitor who can't help but smile.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5518,6 +5546,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A little boy greets an elephant at the zoo, and to his absolute delight, the gentle giant walks right up to the glass for an unforgettable face-to-face encounter filled with pure wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1oyU7josxjHzHVrb2BUU0D_9itMDoepdt",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Safari Barrier Surprise).mp4",
+      "youtube_video_id": "nuerqur8VYA",
+      "youtube_url": "https://youtu.be/nuerqur8VYA",
+      "title": "Anteater Encounters: Grandma Meets a Gentle Giant",
+      "uploaded_at_utc": "2026-12-16T01:37:17Z",
+      "tags": [
+        "anteater",
+        "zoo encounter",
+        "cute animals",
+        "grandma and animal",
+        "wildlife interaction",
+        "animal lovers",
+        "zoo visit",
+        "sweet moments",
+        "giant anteater",
+        "happy grandmother"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#anteater",
+        "#animallovers"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this gentle giant stroll right up to the glass. With that magnificent snout and curious gaze, it shares a heartwarming moment of wonder with a delighted visitor who can't help but smile.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
