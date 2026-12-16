@@ -2786,6 +2786,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this gentle giant stroll right up to the glass. With that magnificent snout and curious gaze, it shares a heartwarming moment of wonder with a delighted visitor who can't help but smile.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1LrTkfZv7Ya_KL1ZPi48HaTXSoj5UV2Y9": {
+      "drive_file_id": "1LrTkfZv7Ya_KL1ZPi48HaTXSoj5UV2Y9",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Playful Chimp Interaction).mp4",
+      "youtube_video_id": "8dmXCU3yfPQ",
+      "youtube_url": "https://youtu.be/8dmXCU3yfPQ",
+      "title": "Baby Meets Tiger Face to Face at the Zoo",
+      "uploaded_at_utc": "2026-12-16T16:21:16Z",
+      "tags": [
+        "baby meets tiger",
+        "tiger at zoo",
+        "baby and tiger",
+        "cute baby interaction",
+        "wildlife encounter",
+        "tiger approaches baby",
+        "zoo animals",
+        "baby excitement",
+        "curious tiger",
+        "amazing zoo moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#tiger",
+        "#baby"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch this incredible moment as a curious tiger walks right up to the glass to greet a little baby. Such a rare, magical meeting between human and wild nature.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5574,6 +5602,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this gentle giant stroll right up to the glass. With that magnificent snout and curious gaze, it shares a heartwarming moment of wonder with a delighted visitor who can't help but smile.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1LrTkfZv7Ya_KL1ZPi48HaTXSoj5UV2Y9",
+      "drive_file_name": "You Won't Believe What This Zoo Animal Just Did (Playful Chimp Interaction).mp4",
+      "youtube_video_id": "8dmXCU3yfPQ",
+      "youtube_url": "https://youtu.be/8dmXCU3yfPQ",
+      "title": "Baby Meets Tiger Face to Face at the Zoo",
+      "uploaded_at_utc": "2026-12-16T16:21:16Z",
+      "tags": [
+        "baby meets tiger",
+        "tiger at zoo",
+        "baby and tiger",
+        "cute baby interaction",
+        "wildlife encounter",
+        "tiger approaches baby",
+        "zoo animals",
+        "baby excitement",
+        "curious tiger",
+        "amazing zoo moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#tiger",
+        "#baby"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch this incredible moment as a curious tiger walks right up to the glass to greet a little baby. Such a rare, magical meeting between human and wild nature.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
