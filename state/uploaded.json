@@ -2814,6 +2814,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch this incredible moment as a curious tiger walks right up to the glass to greet a little baby. Such a rare, magical meeting between human and wild nature.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1tKfIfbJpw1gTQHrdkUcSkBRQhzSjXZih": {
+      "drive_file_id": "1tKfIfbJpw1gTQHrdkUcSkBRQhzSjXZih",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "1toTTI0aM_A",
+      "youtube_url": "https://youtu.be/1toTTI0aM_A",
+      "title": "Baby Meets Jaguar Face-to-Face at Zoo",
+      "uploaded_at_utc": "2026-12-16T23:37:18Z",
+      "tags": [
+        "baby and jaguar",
+        "zoo encounter",
+        "wild animal meeting",
+        "baby at zoo",
+        "jaguar through glass",
+        "cute baby video",
+        "majestic big cat",
+        "animal encounter",
+        "toddler and jaguar",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#jaguar"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this pure moment of wonder as a tiny baby shares a gentle connection with a magnificent jaguar. Separated only by glass, the majestic big cat walks right up to say hello.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5630,6 +5658,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch this incredible moment as a curious tiger walks right up to the glass to greet a little baby. Such a rare, magical meeting between human and wild nature.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1tKfIfbJpw1gTQHrdkUcSkBRQhzSjXZih",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "1toTTI0aM_A",
+      "youtube_url": "https://youtu.be/1toTTI0aM_A",
+      "title": "Baby Meets Jaguar Face-to-Face at Zoo",
+      "uploaded_at_utc": "2026-12-16T23:37:18Z",
+      "tags": [
+        "baby and jaguar",
+        "zoo encounter",
+        "wild animal meeting",
+        "baby at zoo",
+        "jaguar through glass",
+        "cute baby video",
+        "majestic big cat",
+        "animal encounter",
+        "toddler and jaguar",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#jaguar"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this pure moment of wonder as a tiny baby shares a gentle connection with a magnificent jaguar. Separated only by glass, the majestic big cat walks right up to say hello.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
