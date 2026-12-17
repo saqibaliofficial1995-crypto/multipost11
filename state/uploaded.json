@@ -2842,6 +2842,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this pure moment of wonder as a tiny baby shares a gentle connection with a magnificent jaguar. Separated only by glass, the majestic big cat walks right up to say hello.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1Nar8yS7WJ55bGjv83q01ZG0CVN2bNct8": {
+      "drive_file_id": "1Nar8yS7WJ55bGjv83q01ZG0CVN2bNct8",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Rhino Close Staredown).mp4",
+      "youtube_video_id": "Wo0ws3Iqy68",
+      "youtube_url": "https://youtu.be/Wo0ws3Iqy68",
+      "title": "Elk Bugling: Man Calls Majestic Elk Close Up",
+      "uploaded_at_utc": "2026-12-17T11:58:18Z",
+      "tags": [
+        "elk bugling",
+        "wildlife encounter",
+        "bull elk",
+        "nature moments",
+        "animal sounds",
+        "elk calling",
+        "wildlife viewing",
+        "majestic animals",
+        "outdoor adventure",
+        "nature lovers"
+      ],
+      "hashtags": [
+        "#elk",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Listen to that perfect bugle call echoing across the valley. Such a skilled imitation brings this magnificent bull elk right to the fence, and look closely to spot the precious little fawn right behind!",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5686,6 +5714,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this pure moment of wonder as a tiny baby shares a gentle connection with a magnificent jaguar. Separated only by glass, the majestic big cat walks right up to say hello.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1Nar8yS7WJ55bGjv83q01ZG0CVN2bNct8",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Rhino Close Staredown).mp4",
+      "youtube_video_id": "Wo0ws3Iqy68",
+      "youtube_url": "https://youtu.be/Wo0ws3Iqy68",
+      "title": "Elk Bugling: Man Calls Majestic Elk Close Up",
+      "uploaded_at_utc": "2026-12-17T11:58:18Z",
+      "tags": [
+        "elk bugling",
+        "wildlife encounter",
+        "bull elk",
+        "nature moments",
+        "animal sounds",
+        "elk calling",
+        "wildlife viewing",
+        "majestic animals",
+        "outdoor adventure",
+        "nature lovers"
+      ],
+      "hashtags": [
+        "#elk",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Listen to that perfect bugle call echoing across the valley. Such a skilled imitation brings this magnificent bull elk right to the fence, and look closely to spot the precious little fawn right behind!",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
