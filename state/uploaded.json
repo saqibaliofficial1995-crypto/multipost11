@@ -2870,6 +2870,36 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Listen to that perfect bugle call echoing across the valley. Such a skilled imitation brings this magnificent bull elk right to the fence, and look closely to spot the precious little fawn right behind!",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "14M-HhXkAITlmtvm54bzXIa4g8MabRKU4": {
+      "drive_file_id": "14M-HhXkAITlmtvm54bzXIa4g8MabRKU4",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "zbLjQ7E1o94",
+      "youtube_url": "https://youtu.be/zbLjQ7E1o94",
+      "title": "Camel Family Say Hello Through Glass at Zoo",
+      "uploaded_at_utc": "2026-12-17T21:32:08Z",
+      "tags": [
+        "camel",
+        "zoo animals",
+        "cute camel",
+        "baby camel",
+        "animal encounter",
+        "wildlife",
+        "zoo visit",
+        "camel greeting",
+        "curious animals",
+        "family friendly",
+        "nature",
+        "animals"
+      ],
+      "hashtags": [
+        "#camel",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This magnificent camel walks right up to the glass to check out a visitor, but the real surprise appears when a tiny baby camel peeks out from underneath, sharing a truly heartwarming and unforgettable moment together.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5742,6 +5772,36 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Listen to that perfect bugle call echoing across the valley. Such a skilled imitation brings this magnificent bull elk right to the fence, and look closely to spot the precious little fawn right behind!",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "14M-HhXkAITlmtvm54bzXIa4g8MabRKU4",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "zbLjQ7E1o94",
+      "youtube_url": "https://youtu.be/zbLjQ7E1o94",
+      "title": "Camel Family Say Hello Through Glass at Zoo",
+      "uploaded_at_utc": "2026-12-17T21:32:08Z",
+      "tags": [
+        "camel",
+        "zoo animals",
+        "cute camel",
+        "baby camel",
+        "animal encounter",
+        "wildlife",
+        "zoo visit",
+        "camel greeting",
+        "curious animals",
+        "family friendly",
+        "nature",
+        "animals"
+      ],
+      "hashtags": [
+        "#camel",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This magnificent camel walks right up to the glass to check out a visitor, but the real surprise appears when a tiny baby camel peeks out from underneath, sharing a truly heartwarming and unforgettable moment together.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
