@@ -2900,6 +2900,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This magnificent camel walks right up to the glass to check out a visitor, but the real surprise appears when a tiny baby camel peeks out from underneath, sharing a truly heartwarming and unforgettable moment together.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1Gvb9132h_zfX0iX4HrNT13nTufu1hOG9": {
+      "drive_file_id": "1Gvb9132h_zfX0iX4HrNT13nTufu1hOG9",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "L8SI3R3xW5A",
+      "youtube_url": "https://youtu.be/L8SI3R3xW5A",
+      "title": "Hippo Encounter Delights Young Zoo Visitor",
+      "uploaded_at_utc": "2026-12-18T11:40:11Z",
+      "tags": [
+        "hippo encounter",
+        "zoo animals",
+        "cute hippo",
+        "baby hippo",
+        "child at zoo",
+        "wildlife interaction",
+        "animal encounter",
+        "zoo visit",
+        "cute moments",
+        "nature lovers"
+      ],
+      "hashtags": [
+        "#hippo",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A little girl looks in absolute wonder as a massive hippo and its adorable baby glide right up to the glass. This unforgettable face to face zoo moment captures pure childhood magic and animal curiosity.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -5802,6 +5830,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This magnificent camel walks right up to the glass to check out a visitor, but the real surprise appears when a tiny baby camel peeks out from underneath, sharing a truly heartwarming and unforgettable moment together.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1Gvb9132h_zfX0iX4HrNT13nTufu1hOG9",
+      "drive_file_name": "Zoo Animal Decides To Say Hello Up Close (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "L8SI3R3xW5A",
+      "youtube_url": "https://youtu.be/L8SI3R3xW5A",
+      "title": "Hippo Encounter Delights Young Zoo Visitor",
+      "uploaded_at_utc": "2026-12-18T11:40:11Z",
+      "tags": [
+        "hippo encounter",
+        "zoo animals",
+        "cute hippo",
+        "baby hippo",
+        "child at zoo",
+        "wildlife interaction",
+        "animal encounter",
+        "zoo visit",
+        "cute moments",
+        "nature lovers"
+      ],
+      "hashtags": [
+        "#hippo",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A little girl looks in absolute wonder as a massive hippo and its adorable baby glide right up to the glass. This unforgettable face to face zoo moment captures pure childhood magic and animal curiosity.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
