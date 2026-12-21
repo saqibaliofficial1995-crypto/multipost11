@@ -396,6 +396,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A little girl looks in absolute wonder as a massive hippo and its adorable baby glide right up to the glass. This unforgettable face to face zoo moment captures pure childhood magic and animal curiosity.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "149wGzMkLAUXvN339-vddKT96Pwv-vlFP": {
+      "drive_file_id": "149wGzMkLAUXvN339-vddKT96Pwv-vlFP",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "jgntD6mbKys",
+      "youtube_url": "https://youtu.be/jgntD6mbKys",
+      "title": "Elephant Greets Excited Little Boy at Zoo",
+      "uploaded_at_utc": "2026-12-21T16:16:42Z",
+      "tags": [
+        "elephant encounter",
+        "zoo animals",
+        "kids and animals",
+        "cute boy at zoo",
+        "giant elephant",
+        "wildlife interaction",
+        "magical zoo moment",
+        "elephant at window",
+        "child meets elephant",
+        "family zoo trip",
+        "adorable reaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoofun"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure magic unfolds when this curious giant walks right up to the window. The little boy watches in absolute wonder as the magnificent elephant leans in close, sharing a breathtaking moment of connection.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -794,6 +823,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A little girl looks in absolute wonder as a massive hippo and its adorable baby glide right up to the glass. This unforgettable face to face zoo moment captures pure childhood magic and animal curiosity.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "149wGzMkLAUXvN339-vddKT96Pwv-vlFP",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "jgntD6mbKys",
+      "youtube_url": "https://youtu.be/jgntD6mbKys",
+      "title": "Elephant Greets Excited Little Boy at Zoo",
+      "uploaded_at_utc": "2026-12-21T16:16:42Z",
+      "tags": [
+        "elephant encounter",
+        "zoo animals",
+        "kids and animals",
+        "cute boy at zoo",
+        "giant elephant",
+        "wildlife interaction",
+        "magical zoo moment",
+        "elephant at window",
+        "child meets elephant",
+        "family zoo trip",
+        "adorable reaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#elephant",
+        "#zoofun"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure magic unfolds when this curious giant walks right up to the window. The little boy watches in absolute wonder as the magnificent elephant leans in close, sharing a breathtaking moment of connection.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
