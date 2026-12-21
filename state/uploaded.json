@@ -425,6 +425,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure magic unfolds when this curious giant walks right up to the window. The little boy watches in absolute wonder as the magnificent elephant leans in close, sharing a breathtaking moment of connection.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1ExLUxOZKHHHZ1pt2nTmlGQmUGusjVmfm": {
+      "drive_file_id": "1ExLUxOZKHHHZ1pt2nTmlGQmUGusjVmfm",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Rhino Close Staredown).mp4",
+      "youtube_video_id": "38i28Ahzjkc",
+      "youtube_url": "https://youtu.be/38i28Ahzjkc",
+      "title": "Bald Eagle Flies Straight Toward Senior Man At Sanctuary",
+      "uploaded_at_utc": "2026-12-21T23:51:08Z",
+      "tags": [
+        "bald eagle",
+        "eagle encounter",
+        "bird of prey",
+        "wildlife sanctuary",
+        "animal behavior",
+        "eagle flight",
+        "majestic bird",
+        "zoo encounter",
+        "senior and eagle",
+        "bird lover"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baldeagle",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A magnificent bald eagle takes flight and lands right against the glass to greet an admiring visitor. This breathtaking close encounter showcases the sheer power and beauty of America's national bird up close.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -852,6 +880,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure magic unfolds when this curious giant walks right up to the window. The little boy watches in absolute wonder as the magnificent elephant leans in close, sharing a breathtaking moment of connection.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1ExLUxOZKHHHZ1pt2nTmlGQmUGusjVmfm",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Rhino Close Staredown).mp4",
+      "youtube_video_id": "38i28Ahzjkc",
+      "youtube_url": "https://youtu.be/38i28Ahzjkc",
+      "title": "Bald Eagle Flies Straight Toward Senior Man At Sanctuary",
+      "uploaded_at_utc": "2026-12-21T23:51:08Z",
+      "tags": [
+        "bald eagle",
+        "eagle encounter",
+        "bird of prey",
+        "wildlife sanctuary",
+        "animal behavior",
+        "eagle flight",
+        "majestic bird",
+        "zoo encounter",
+        "senior and eagle",
+        "bird lover"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#baldeagle",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A magnificent bald eagle takes flight and lands right against the glass to greet an admiring visitor. This breathtaking close encounter showcases the sheer power and beauty of America's national bird up close.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
