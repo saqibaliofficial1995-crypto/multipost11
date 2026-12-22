@@ -453,6 +453,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A magnificent bald eagle takes flight and lands right against the glass to greet an admiring visitor. This breathtaking close encounter showcases the sheer power and beauty of America's national bird up close.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1BJzNXzrCTYFs7mo17WiAgA1NpRf5tSuu": {
+      "drive_file_id": "1BJzNXzrCTYFs7mo17WiAgA1NpRf5tSuu",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Playful Water Splash).mp4",
+      "youtube_video_id": "PCJ1nTvSnog",
+      "youtube_url": "https://youtu.be/PCJ1nTvSnog",
+      "title": "Giraffe Visits Toddler at Zoo Window",
+      "uploaded_at_utc": "2026-12-22T13:01:04Z",
+      "tags": [
+        "giraffe",
+        "toddler",
+        "zoo",
+        "safari",
+        "cute animal encounter",
+        "wildlife",
+        "kids at zoo",
+        "animals and kids",
+        "curious giraffe",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#giraffe",
+        "#zooanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills the air as a curious giraffe decides to check out the tiny visitor. Stepping right up to the glass, it shares a magical moment of connection with an amazed little boy.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -908,6 +936,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A magnificent bald eagle takes flight and lands right against the glass to greet an admiring visitor. This breathtaking close encounter showcases the sheer power and beauty of America's national bird up close.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1BJzNXzrCTYFs7mo17WiAgA1NpRf5tSuu",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Playful Water Splash).mp4",
+      "youtube_video_id": "PCJ1nTvSnog",
+      "youtube_url": "https://youtu.be/PCJ1nTvSnog",
+      "title": "Giraffe Visits Toddler at Zoo Window",
+      "uploaded_at_utc": "2026-12-22T13:01:04Z",
+      "tags": [
+        "giraffe",
+        "toddler",
+        "zoo",
+        "safari",
+        "cute animal encounter",
+        "wildlife",
+        "kids at zoo",
+        "animals and kids",
+        "curious giraffe",
+        "zoo animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#giraffe",
+        "#zooanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills the air as a curious giraffe decides to check out the tiny visitor. Stepping right up to the glass, it shares a magical moment of connection with an amazed little boy.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
