@@ -481,6 +481,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills the air as a curious giraffe decides to check out the tiny visitor. Stepping right up to the glass, it shares a magical moment of connection with an amazed little boy.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1e2I8W_najkP4mRC-uO18olWYcyhGy6tZ": {
+      "drive_file_id": "1e2I8W_najkP4mRC-uO18olWYcyhGy6tZ",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "nPLaNmadAOE",
+      "youtube_url": "https://youtu.be/nPLaNmadAOE",
+      "title": "Komodo Dragon Approaches Boy at Zoo Glass",
+      "uploaded_at_utc": "2026-12-22T22:43:41Z",
+      "tags": [
+        "Komodo Dragon",
+        "Zoo Animals",
+        "Reptile Encounter",
+        "Wildlife Close Up",
+        "Zoo Visit",
+        "Giant Lizard",
+        "Child and Animal",
+        "Nature Discovery",
+        "Exotic Animals",
+        "Animal Interaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#komododragon",
+        "#zooanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this giant Komodo dragon march right up to the glass to say hello. That curious little boy gets the wildlife encounter of a lifetime, marveling at those amazing prehistoric scales up close.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -964,6 +992,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills the air as a curious giraffe decides to check out the tiny visitor. Stepping right up to the glass, it shares a magical moment of connection with an amazed little boy.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1e2I8W_najkP4mRC-uO18olWYcyhGy6tZ",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "nPLaNmadAOE",
+      "youtube_url": "https://youtu.be/nPLaNmadAOE",
+      "title": "Komodo Dragon Approaches Boy at Zoo Glass",
+      "uploaded_at_utc": "2026-12-22T22:43:41Z",
+      "tags": [
+        "Komodo Dragon",
+        "Zoo Animals",
+        "Reptile Encounter",
+        "Wildlife Close Up",
+        "Zoo Visit",
+        "Giant Lizard",
+        "Child and Animal",
+        "Nature Discovery",
+        "Exotic Animals",
+        "Animal Interaction"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#komododragon",
+        "#zooanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this giant Komodo dragon march right up to the glass to say hello. That curious little boy gets the wildlife encounter of a lifetime, marveling at those amazing prehistoric scales up close.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
