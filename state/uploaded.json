@@ -509,6 +509,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this giant Komodo dragon march right up to the glass to say hello. That curious little boy gets the wildlife encounter of a lifetime, marveling at those amazing prehistoric scales up close.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1SdrHK27mlV-AoOVJixn4YsxFjzbPlYJ2": {
+      "drive_file_id": "1SdrHK27mlV-AoOVJixn4YsxFjzbPlYJ2",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "q3j2a2MNz-c",
+      "youtube_url": "https://youtu.be/q3j2a2MNz-c",
+      "title": "Bison Family Close Up Through Glass With Granddaughter",
+      "uploaded_at_utc": "2026-12-23T12:45:14Z",
+      "tags": [
+        "bison encounter",
+        "bison through window",
+        "wildlife up close",
+        "grandpa and granddaughter",
+        "baby bison",
+        "animal encounter",
+        "wildlife viewing",
+        "bison family",
+        "curious animals",
+        "nature wonder"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bison",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "That is a huge bison standing right outside the window. Look at those massive horns. Wait, there is even a tiny baby coming right behind it. Such an incredible moment for this little girl.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1020,6 +1048,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this giant Komodo dragon march right up to the glass to say hello. That curious little boy gets the wildlife encounter of a lifetime, marveling at those amazing prehistoric scales up close.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1SdrHK27mlV-AoOVJixn4YsxFjzbPlYJ2",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Wildlife Magic Moment).mp4",
+      "youtube_video_id": "q3j2a2MNz-c",
+      "youtube_url": "https://youtu.be/q3j2a2MNz-c",
+      "title": "Bison Family Close Up Through Glass With Granddaughter",
+      "uploaded_at_utc": "2026-12-23T12:45:14Z",
+      "tags": [
+        "bison encounter",
+        "bison through window",
+        "wildlife up close",
+        "grandpa and granddaughter",
+        "baby bison",
+        "animal encounter",
+        "wildlife viewing",
+        "bison family",
+        "curious animals",
+        "nature wonder"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bison",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "That is a huge bison standing right outside the window. Look at those massive horns. Wait, there is even a tiny baby coming right behind it. Such an incredible moment for this little girl.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
