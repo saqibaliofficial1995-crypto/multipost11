@@ -537,6 +537,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "That is a huge bison standing right outside the window. Look at those massive horns. Wait, there is even a tiny baby coming right behind it. Such an incredible moment for this little girl.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1tHM6iaC5i2a5s_Clrg4aRXCEGvBLRqas": {
+      "drive_file_id": "1tHM6iaC5i2a5s_Clrg4aRXCEGvBLRqas",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "i_Nx3RyvoQA",
+      "youtube_url": "https://youtu.be/i_Nx3RyvoQA",
+      "title": "Fox meets toddler face to face through zoo glass",
+      "uploaded_at_utc": "2026-12-23T22:16:52Z",
+      "tags": [
+        "fox meeting toddler",
+        "zoo animal encounter",
+        "fox and child",
+        "wildlife through glass",
+        "curious red fox",
+        "toddler at zoo",
+        "cute animal moments",
+        "wildlife interaction",
+        "fox greeting child",
+        "zoo wildlife"
+      ],
+      "hashtags": [
+        "#fox",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A curious toddler comes face to face with a stunning red fox at the zoo. As the fox steps closer, another playful kit rolls onto its back, creating an unforgettable moment of pure wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1076,6 +1104,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "That is a huge bison standing right outside the window. Look at those massive horns. Wait, there is even a tiny baby coming right behind it. Such an incredible moment for this little girl.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1tHM6iaC5i2a5s_Clrg4aRXCEGvBLRqas",
+      "drive_file_name": "Grandma's Sweetest Encounter With An Aquarium Animal (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "i_Nx3RyvoQA",
+      "youtube_url": "https://youtu.be/i_Nx3RyvoQA",
+      "title": "Fox meets toddler face to face through zoo glass",
+      "uploaded_at_utc": "2026-12-23T22:16:52Z",
+      "tags": [
+        "fox meeting toddler",
+        "zoo animal encounter",
+        "fox and child",
+        "wildlife through glass",
+        "curious red fox",
+        "toddler at zoo",
+        "cute animal moments",
+        "wildlife interaction",
+        "fox greeting child",
+        "zoo wildlife"
+      ],
+      "hashtags": [
+        "#fox",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A curious toddler comes face to face with a stunning red fox at the zoo. As the fox steps closer, another playful kit rolls onto its back, creating an unforgettable moment of pure wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
