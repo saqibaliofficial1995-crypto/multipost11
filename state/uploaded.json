@@ -593,6 +593,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This little boy gets the surprise of a lifetime when a colorful mandrill walks right up to the glass to say hello. Pure wonder fills his face during this unforgettable face to face zoo encounter.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1J7ZvSRh2RQTCkQ8zYI3bk3GcxwmwTvGu": {
+      "drive_file_id": "1J7ZvSRh2RQTCkQ8zYI3bk3GcxwmwTvGu",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "EWutjVLhzNU",
+      "youtube_url": "https://youtu.be/EWutjVLhzNU",
+      "title": "Grandpa Meets Majestic Reindeer Up Close",
+      "uploaded_at_utc": "2026-12-24T22:14:04Z",
+      "tags": [
+        "reindeer",
+        "wildlife",
+        "zoo encounter",
+        "grandfather",
+        "animals",
+        "nature",
+        "majestic antlers",
+        "wildlife viewing",
+        "cute animals",
+        "family moments"
+      ],
+      "hashtags": [
+        "#reindeer",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at those incredible antlers approaching the glass. This majestic reindeer calmly walks right up to say hello, creating a truly unforgettable and magical wildlife encounter that leaves everyone smiling in sheer wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1188,6 +1216,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This little boy gets the surprise of a lifetime when a colorful mandrill walks right up to the glass to say hello. Pure wonder fills his face during this unforgettable face to face zoo encounter.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1J7ZvSRh2RQTCkQ8zYI3bk3GcxwmwTvGu",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Unbreakable Bond Through Glass).mp4",
+      "youtube_video_id": "EWutjVLhzNU",
+      "youtube_url": "https://youtu.be/EWutjVLhzNU",
+      "title": "Grandpa Meets Majestic Reindeer Up Close",
+      "uploaded_at_utc": "2026-12-24T22:14:04Z",
+      "tags": [
+        "reindeer",
+        "wildlife",
+        "zoo encounter",
+        "grandfather",
+        "animals",
+        "nature",
+        "majestic antlers",
+        "wildlife viewing",
+        "cute animals",
+        "family moments"
+      ],
+      "hashtags": [
+        "#reindeer",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at those incredible antlers approaching the glass. This majestic reindeer calmly walks right up to say hello, creating a truly unforgettable and magical wildlife encounter that leaves everyone smiling in sheer wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
