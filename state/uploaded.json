@@ -649,6 +649,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch closely as this curious little girl points at a resting snow leopard, only for the magnificent big cat to wake up, stroll down the rocky cliff, and come right up to the glass to greet her.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1rpjmsxpiYcR5pGAzyB_4k8bO9ICReZ8R": {
+      "drive_file_id": "1rpjmsxpiYcR5pGAzyB_4k8bO9ICReZ8R",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Gentle Giant Elephant Approach).mp4",
+      "youtube_video_id": "CEZmhJJqjAY",
+      "youtube_url": "https://youtu.be/CEZmhJJqjAY",
+      "title": "Beluga Whale Greets Elderly Woman at Aquarium",
+      "uploaded_at_utc": "2026-12-25T22:13:53Z",
+      "tags": [
+        "beluga whale",
+        "aquarium visit",
+        "elderly woman",
+        "animal encounter",
+        "cute whale",
+        "marine life",
+        "whales swimming",
+        "heartwarming moment",
+        "aquarium animals",
+        "sweet interaction"
+      ],
+      "hashtags": [
+        "#belugawhale",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure magic unfolds when this curious beluga whale swims right up to greet an elderly visitor, locking eyes through the glass and sharing a heartwarming moment of pure connection between species.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1300,6 +1328,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch closely as this curious little girl points at a resting snow leopard, only for the magnificent big cat to wake up, stroll down the rocky cliff, and come right up to the glass to greet her.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1rpjmsxpiYcR5pGAzyB_4k8bO9ICReZ8R",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Gentle Giant Elephant Approach).mp4",
+      "youtube_video_id": "CEZmhJJqjAY",
+      "youtube_url": "https://youtu.be/CEZmhJJqjAY",
+      "title": "Beluga Whale Greets Elderly Woman at Aquarium",
+      "uploaded_at_utc": "2026-12-25T22:13:53Z",
+      "tags": [
+        "beluga whale",
+        "aquarium visit",
+        "elderly woman",
+        "animal encounter",
+        "cute whale",
+        "marine life",
+        "whales swimming",
+        "heartwarming moment",
+        "aquarium animals",
+        "sweet interaction"
+      ],
+      "hashtags": [
+        "#belugawhale",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure magic unfolds when this curious beluga whale swims right up to greet an elderly visitor, locking eyes through the glass and sharing a heartwarming moment of pure connection between species.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
