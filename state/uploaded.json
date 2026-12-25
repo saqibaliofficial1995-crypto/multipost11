@@ -621,6 +621,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at those incredible antlers approaching the glass. This majestic reindeer calmly walks right up to say hello, creating a truly unforgettable and magical wildlife encounter that leaves everyone smiling in sheer wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1GgEjFu7o4jPrrdNvM7IpvKbpNWiYqNx4": {
+      "drive_file_id": "1GgEjFu7o4jPrrdNvM7IpvKbpNWiYqNx4",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Baby Giggles At The Window).mp4",
+      "youtube_video_id": "7MJnANPEW18",
+      "youtube_url": "https://youtu.be/7MJnANPEW18",
+      "title": "Snow Leopard Comes Right Up to Curious Little Girl at Zoo",
+      "uploaded_at_utc": "2026-12-25T12:40:51Z",
+      "tags": [
+        "snow leopard",
+        "zoo animals",
+        "wildlife encounter",
+        "cute kid and animal",
+        "big cats",
+        "snow leopard interaction",
+        "zoo visit",
+        "animal encounter",
+        "wildlife",
+        "cute animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#snowleopard",
+        "#zooencounter"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch closely as this curious little girl points at a resting snow leopard, only for the magnificent big cat to wake up, stroll down the rocky cliff, and come right up to the glass to greet her.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1244,6 +1272,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at those incredible antlers approaching the glass. This majestic reindeer calmly walks right up to say hello, creating a truly unforgettable and magical wildlife encounter that leaves everyone smiling in sheer wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1GgEjFu7o4jPrrdNvM7IpvKbpNWiYqNx4",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Baby Giggles At The Window).mp4",
+      "youtube_video_id": "7MJnANPEW18",
+      "youtube_url": "https://youtu.be/7MJnANPEW18",
+      "title": "Snow Leopard Comes Right Up to Curious Little Girl at Zoo",
+      "uploaded_at_utc": "2026-12-25T12:40:51Z",
+      "tags": [
+        "snow leopard",
+        "zoo animals",
+        "wildlife encounter",
+        "cute kid and animal",
+        "big cats",
+        "snow leopard interaction",
+        "zoo visit",
+        "animal encounter",
+        "wildlife",
+        "cute animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#snowleopard",
+        "#zooencounter"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch closely as this curious little girl points at a resting snow leopard, only for the magnificent big cat to wake up, stroll down the rocky cliff, and come right up to the glass to greet her.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
