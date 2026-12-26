@@ -677,6 +677,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure magic unfolds when this curious beluga whale swims right up to greet an elderly visitor, locking eyes through the glass and sharing a heartwarming moment of pure connection between species.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "157ekrUP5t8Zst0ZkghNVZ-jHb8e86QxY": {
+      "drive_file_id": "157ekrUP5t8Zst0ZkghNVZ-jHb8e86QxY",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "HpDhM44fVA8",
+      "youtube_url": "https://youtu.be/HpDhM44fVA8",
+      "title": "Bear visits grandma through the window with a surprise cub",
+      "uploaded_at_utc": "2026-12-26T11:59:26Z",
+      "tags": [
+        "bear encounter",
+        "wildlife interaction",
+        "grandma and bear",
+        "black bear cub",
+        "cute bear moment",
+        "animal encounter zoo wildlife",
+        "wholesome video",
+        "elderly woman animal",
+        "nature surprise",
+        "wild animal visiting"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bear",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This grandmother gets the surprise of her life when a massive black bear walks right up to the window. As if that wasn't special enough, an adorable little cub pops up right behind her.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1356,6 +1384,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure magic unfolds when this curious beluga whale swims right up to greet an elderly visitor, locking eyes through the glass and sharing a heartwarming moment of pure connection between species.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "157ekrUP5t8Zst0ZkghNVZ-jHb8e86QxY",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Sweet Glass Tap Moment).mp4",
+      "youtube_video_id": "HpDhM44fVA8",
+      "youtube_url": "https://youtu.be/HpDhM44fVA8",
+      "title": "Bear visits grandma through the window with a surprise cub",
+      "uploaded_at_utc": "2026-12-26T11:59:26Z",
+      "tags": [
+        "bear encounter",
+        "wildlife interaction",
+        "grandma and bear",
+        "black bear cub",
+        "cute bear moment",
+        "animal encounter zoo wildlife",
+        "wholesome video",
+        "elderly woman animal",
+        "nature surprise",
+        "wild animal visiting"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#bear",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This grandmother gets the surprise of her life when a massive black bear walks right up to the window. As if that wasn't special enough, an adorable little cub pops up right behind her.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
