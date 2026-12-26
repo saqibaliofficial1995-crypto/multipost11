@@ -705,6 +705,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This grandmother gets the surprise of her life when a massive black bear walks right up to the window. As if that wasn't special enough, an adorable little cub pops up right behind her.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1aNk3cN2nJ6PeXHj49RGm_nBHpjDF6gIh": {
+      "drive_file_id": "1aNk3cN2nJ6PeXHj49RGm_nBHpjDF6gIh",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Cheeky Chimp Smiles).mp4",
+      "youtube_video_id": "JiHBPpfURSA",
+      "youtube_url": "https://youtu.be/JiHBPpfURSA",
+      "title": "Snow Leopard's Precious Surprise at the Zoo",
+      "uploaded_at_utc": "2026-12-26T21:06:43Z",
+      "tags": [
+        "snow leopard",
+        "zoo animals",
+        "wildlife encounter",
+        "cute animal moments",
+        "snow leopard cub",
+        "zoo visitors",
+        "animal interaction",
+        "big cats",
+        "wildlife viewing",
+        "adorable animals"
+      ],
+      "hashtags": [
+        "#snowleopard",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A majestic snow leopard walks right up to the glass to greet an excited visitor, but the real surprise comes when an adorable little cub pops up from behind, adding pure joy to this unforgettable encounter.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1412,6 +1440,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This grandmother gets the surprise of her life when a massive black bear walks right up to the window. As if that wasn't special enough, an adorable little cub pops up right behind her.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1aNk3cN2nJ6PeXHj49RGm_nBHpjDF6gIh",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Cheeky Chimp Smiles).mp4",
+      "youtube_video_id": "JiHBPpfURSA",
+      "youtube_url": "https://youtu.be/JiHBPpfURSA",
+      "title": "Snow Leopard's Precious Surprise at the Zoo",
+      "uploaded_at_utc": "2026-12-26T21:06:43Z",
+      "tags": [
+        "snow leopard",
+        "zoo animals",
+        "wildlife encounter",
+        "cute animal moments",
+        "snow leopard cub",
+        "zoo visitors",
+        "animal interaction",
+        "big cats",
+        "wildlife viewing",
+        "adorable animals"
+      ],
+      "hashtags": [
+        "#snowleopard",
+        "#zoo",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "A majestic snow leopard walks right up to the glass to greet an excited visitor, but the real surprise comes when an adorable little cub pops up from behind, adding pure joy to this unforgettable encounter.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
