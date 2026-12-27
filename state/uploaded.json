@@ -733,6 +733,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A majestic snow leopard walks right up to the glass to greet an excited visitor, but the real surprise comes when an adorable little cub pops up from behind, adding pure joy to this unforgettable encounter.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1H8Wxn8J5mMAxFGs_9GtViNiCl0Y6E7g9": {
+      "drive_file_id": "1H8Wxn8J5mMAxFGs_9GtViNiCl0Y6E7g9",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Rhino Close Staredown).mp4",
+      "youtube_video_id": "FjPNJhv79XU",
+      "youtube_url": "https://youtu.be/FjPNJhv79XU",
+      "title": "Toddler Meets Real Reindeer Face to Face",
+      "uploaded_at_utc": "2026-12-27T12:11:24Z",
+      "tags": [
+        "reindeer",
+        "toddler reaction",
+        "wildlife encounter",
+        "santa reindeer",
+        "cute kid moment",
+        "animal interaction",
+        "winter wildlife",
+        "kids and animals",
+        "magic of childhood",
+        "animal close up"
+      ],
+      "hashtags": [
+        "#reindeer",
+        "#cute",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure childhood magic unfolds as this little girl excitedly says hello to a majestic reindeer. Walking right up to the glass, the gentle giant comes in close for an unforgettable meeting.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1468,6 +1496,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "A majestic snow leopard walks right up to the glass to greet an excited visitor, but the real surprise comes when an adorable little cub pops up from behind, adding pure joy to this unforgettable encounter.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1H8Wxn8J5mMAxFGs_9GtViNiCl0Y6E7g9",
+      "drive_file_name": "He Had No Idea What Was Lurking Behind The Glass (Rhino Close Staredown).mp4",
+      "youtube_video_id": "FjPNJhv79XU",
+      "youtube_url": "https://youtu.be/FjPNJhv79XU",
+      "title": "Toddler Meets Real Reindeer Face to Face",
+      "uploaded_at_utc": "2026-12-27T12:11:24Z",
+      "tags": [
+        "reindeer",
+        "toddler reaction",
+        "wildlife encounter",
+        "santa reindeer",
+        "cute kid moment",
+        "animal interaction",
+        "winter wildlife",
+        "kids and animals",
+        "magic of childhood",
+        "animal close up"
+      ],
+      "hashtags": [
+        "#reindeer",
+        "#cute",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure childhood magic unfolds as this little girl excitedly says hello to a majestic reindeer. Walking right up to the glass, the gentle giant comes in close for an unforgettable meeting.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
