@@ -761,6 +761,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure childhood magic unfolds as this little girl excitedly says hello to a majestic reindeer. Walking right up to the glass, the gentle giant comes in close for an unforgettable meeting.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1-9f_KCUuJUjkvOnb7POoC_h-q24mOXaS": {
+      "drive_file_id": "1-9f_KCUuJUjkvOnb7POoC_h-q24mOXaS",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "aoiEWngTgyc",
+      "youtube_url": "https://youtu.be/aoiEWngTgyc",
+      "title": "Baby's First Big Fish Encounter at the Aquarium",
+      "uploaded_at_utc": "2026-12-27T21:37:19Z",
+      "tags": [
+        "baby at aquarium",
+        "toddler reaction",
+        "giant fish",
+        "aquarium visit",
+        "baby pointing at fish",
+        "cute baby moments",
+        "family day out",
+        "kids and animals",
+        "marine life for kids",
+        "toddler laughing"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#aquarium",
+        "#babyreaction"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this little one's eyes as a gentle giant glides through the water. Watching a toddler experience the magic of sea life for the very first time is simply unforgettable and heartwarming.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1524,6 +1552,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure childhood magic unfolds as this little girl excitedly says hello to a majestic reindeer. Walking right up to the glass, the gentle giant comes in close for an unforgettable meeting.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1-9f_KCUuJUjkvOnb7POoC_h-q24mOXaS",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "aoiEWngTgyc",
+      "youtube_url": "https://youtu.be/aoiEWngTgyc",
+      "title": "Baby's First Big Fish Encounter at the Aquarium",
+      "uploaded_at_utc": "2026-12-27T21:37:19Z",
+      "tags": [
+        "baby at aquarium",
+        "toddler reaction",
+        "giant fish",
+        "aquarium visit",
+        "baby pointing at fish",
+        "cute baby moments",
+        "family day out",
+        "kids and animals",
+        "marine life for kids",
+        "toddler laughing"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#aquarium",
+        "#babyreaction"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this little one's eyes as a gentle giant glides through the water. Watching a toddler experience the magic of sea life for the very first time is simply unforgettable and heartwarming.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
