@@ -789,6 +789,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this little one's eyes as a gentle giant glides through the water. Watching a toddler experience the magic of sea life for the very first time is simply unforgettable and heartwarming.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1XgIIqiA5O01Vn-uiJq6zkd43erh400zw": {
+      "drive_file_id": "1XgIIqiA5O01Vn-uiJq6zkd43erh400zw",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Shocking Charge Reaction).mp4",
+      "youtube_video_id": "_Vy5vj11wR8",
+      "youtube_url": "https://youtu.be/_Vy5vj11wR8",
+      "title": "Wolf Howls Back at Man Through Zoo Window",
+      "uploaded_at_utc": "2026-12-28T14:53:47Z",
+      "tags": [
+        "wolf",
+        "howling wolf",
+        "zoo animals",
+        "wildlife encounter",
+        "animal behavior",
+        "wolf howling",
+        "nature",
+        "cute wolf",
+        "amazing wildlife",
+        "zoo enclosure",
+        "animal communication"
+      ],
+      "hashtags": [
+        "#wolf",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "When this man mimics a howl against the glass, a majestic wolf approaches and sits right before him. Another curious companion soon joins in, captivated by the gentle sound in a truly magical encounter.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1580,6 +1609,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this little one's eyes as a gentle giant glides through the water. Watching a toddler experience the magic of sea life for the very first time is simply unforgettable and heartwarming.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1XgIIqiA5O01Vn-uiJq6zkd43erh400zw",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Shocking Charge Reaction).mp4",
+      "youtube_video_id": "_Vy5vj11wR8",
+      "youtube_url": "https://youtu.be/_Vy5vj11wR8",
+      "title": "Wolf Howls Back at Man Through Zoo Window",
+      "uploaded_at_utc": "2026-12-28T14:53:47Z",
+      "tags": [
+        "wolf",
+        "howling wolf",
+        "zoo animals",
+        "wildlife encounter",
+        "animal behavior",
+        "wolf howling",
+        "nature",
+        "cute wolf",
+        "amazing wildlife",
+        "zoo enclosure",
+        "animal communication"
+      ],
+      "hashtags": [
+        "#wolf",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "When this man mimics a howl against the glass, a majestic wolf approaches and sits right before him. Another curious companion soon joins in, captivated by the gentle sound in a truly magical encounter.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
