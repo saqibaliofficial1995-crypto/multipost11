@@ -818,6 +818,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "When this man mimics a howl against the glass, a majestic wolf approaches and sits right before him. Another curious companion soon joins in, captivated by the gentle sound in a truly magical encounter.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1c5ThI7ib9DXkA2qVV6N6vj88ntfamXh4": {
+      "drive_file_id": "1c5ThI7ib9DXkA2qVV6N6vj88ntfamXh4",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Intense Face To Face).mp4",
+      "youtube_video_id": "6eTDRoFePqY",
+      "youtube_url": "https://youtu.be/6eTDRoFePqY",
+      "title": "Camel Family Encounter Thrills Young Boy at Zoo",
+      "uploaded_at_utc": "2026-12-29T01:18:14Z",
+      "tags": [
+        "camel",
+        "baby camel",
+        "zoo animal",
+        "cute animal encounter",
+        "kids and animals",
+        "animal friendship",
+        "zoo visit",
+        "wildlife",
+        "cute baby camel",
+        "sweet moment",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#camel",
+        "#animals",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this young boy as a gentle giant approaches him at the zoo, followed by the sweetest surprise of all when a tiny baby camel steps right up to say hello.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1638,6 +1667,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "When this man mimics a howl against the glass, a majestic wolf approaches and sits right before him. Another curious companion soon joins in, captivated by the gentle sound in a truly magical encounter.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1c5ThI7ib9DXkA2qVV6N6vj88ntfamXh4",
+      "drive_file_name": "Heartwarming Moment Between A Human And Zoo Animal (Intense Face To Face).mp4",
+      "youtube_video_id": "6eTDRoFePqY",
+      "youtube_url": "https://youtu.be/6eTDRoFePqY",
+      "title": "Camel Family Encounter Thrills Young Boy at Zoo",
+      "uploaded_at_utc": "2026-12-29T01:18:14Z",
+      "tags": [
+        "camel",
+        "baby camel",
+        "zoo animal",
+        "cute animal encounter",
+        "kids and animals",
+        "animal friendship",
+        "zoo visit",
+        "wildlife",
+        "cute baby camel",
+        "sweet moment",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#camel",
+        "#animals",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure wonder fills this young boy as a gentle giant approaches him at the zoo, followed by the sweetest surprise of all when a tiny baby camel steps right up to say hello.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
