@@ -875,6 +875,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this incredible moment as an elderly woman comes face to face with a massive alligator. It is almost unbelievable how close they get, sharing a gentle and unforgettable encounter right through the glass.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1YhMSx7_mO9ng8vMoxPn1boh_hvfKAeqo": {
+      "drive_file_id": "1YhMSx7_mO9ng8vMoxPn1boh_hvfKAeqo",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Precious Child Wonder).mp4",
+      "youtube_video_id": "XSYLn8a84gU",
+      "youtube_url": "https://youtu.be/XSYLn8a84gU",
+      "title": "Manatee Encounter at the Aquarium",
+      "uploaded_at_utc": "2026-12-29T22:58:04Z",
+      "tags": [
+        "manatee",
+        "aquarium",
+        "sea cow",
+        "animal encounter",
+        "wildlife",
+        "aquarium visit",
+        "cute animals",
+        "marine life",
+        "nature lovers",
+        "adorable moments"
+      ],
+      "hashtags": [
+        "#manatee",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at these gentle giants swimming right up to the glass. A curious mother and her little calf share an unforgettable moment of connection with a delighted visitor at the aquarium.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1752,6 +1780,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this incredible moment as an elderly woman comes face to face with a massive alligator. It is almost unbelievable how close they get, sharing a gentle and unforgettable encounter right through the glass.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1YhMSx7_mO9ng8vMoxPn1boh_hvfKAeqo",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Precious Child Wonder).mp4",
+      "youtube_video_id": "XSYLn8a84gU",
+      "youtube_url": "https://youtu.be/XSYLn8a84gU",
+      "title": "Manatee Encounter at the Aquarium",
+      "uploaded_at_utc": "2026-12-29T22:58:04Z",
+      "tags": [
+        "manatee",
+        "aquarium",
+        "sea cow",
+        "animal encounter",
+        "wildlife",
+        "aquarium visit",
+        "cute animals",
+        "marine life",
+        "nature lovers",
+        "adorable moments"
+      ],
+      "hashtags": [
+        "#manatee",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at these gentle giants swimming right up to the glass. A curious mother and her little calf share an unforgettable moment of connection with a delighted visitor at the aquarium.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
