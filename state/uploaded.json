@@ -847,6 +847,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this young boy as a gentle giant approaches him at the zoo, followed by the sweetest surprise of all when a tiny baby camel steps right up to say hello.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1aEV74wL0U8Yx7Cug-ylwCS4kFbMvFIuz": {
+      "drive_file_id": "1aEV74wL0U8Yx7Cug-ylwCS4kFbMvFIuz",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Aquarium Wonder).mp4",
+      "youtube_video_id": "NnGAW1KJ4ug",
+      "youtube_url": "https://youtu.be/NnGAW1KJ4ug",
+      "title": "Grandma's Close Encounter with a Giant Alligator",
+      "uploaded_at_utc": "2026-12-29T14:04:41Z",
+      "tags": [
+        "alligator",
+        "crocodile",
+        "grandma",
+        "zoo animals",
+        "wildlife encounter",
+        "giant alligator",
+        "cute moment",
+        "animal behavior",
+        "zoo visit",
+        "prehistoric"
+      ],
+      "hashtags": [
+        "#alligator",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this incredible moment as an elderly woman comes face to face with a massive alligator. It is almost unbelievable how close they get, sharing a gentle and unforgettable encounter right through the glass.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1696,6 +1724,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure wonder fills this young boy as a gentle giant approaches him at the zoo, followed by the sweetest surprise of all when a tiny baby camel steps right up to say hello.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1aEV74wL0U8Yx7Cug-ylwCS4kFbMvFIuz",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Aquarium Wonder).mp4",
+      "youtube_video_id": "NnGAW1KJ4ug",
+      "youtube_url": "https://youtu.be/NnGAW1KJ4ug",
+      "title": "Grandma's Close Encounter with a Giant Alligator",
+      "uploaded_at_utc": "2026-12-29T14:04:41Z",
+      "tags": [
+        "alligator",
+        "crocodile",
+        "grandma",
+        "zoo animals",
+        "wildlife encounter",
+        "giant alligator",
+        "cute moment",
+        "animal behavior",
+        "zoo visit",
+        "prehistoric"
+      ],
+      "hashtags": [
+        "#alligator",
+        "#wildlife",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this incredible moment as an elderly woman comes face to face with a massive alligator. It is almost unbelievable how close they get, sharing a gentle and unforgettable encounter right through the glass.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
