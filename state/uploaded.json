@@ -931,6 +931,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this sweet sea otter swimming right up to the glass to greet visitors. Floating comfortably on its back with paws folded, it shares a magical moment connecting directly through the aquarium window.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1wt9iEHuIeNzX9nW9Ks4PuEddpYQaQRB9": {
+      "drive_file_id": "1wt9iEHuIeNzX9nW9Ks4PuEddpYQaQRB9",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Friendly Beluga Smile).mp4",
+      "youtube_video_id": "HeFFuTAXEHw",
+      "youtube_url": "https://youtu.be/HeFFuTAXEHw",
+      "title": "Zoo Magic: Boy Meets Swinging Monkey",
+      "uploaded_at_utc": "2026-12-30T23:00:13Z",
+      "tags": [
+        "spider monkey",
+        "zoo animals",
+        "kids and animals",
+        "cute toddler",
+        "wildlife encounter",
+        "monkey swings",
+        "zoo trip",
+        "animal reaction",
+        "family fun",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoovisit",
+        "#monkeys"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure childhood magic happens when this little boy locks eyes with a playful spider monkey. Swinging right up to the glass, the clever animal shares an unforgettable moment with its amazed new friend.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1864,6 +1892,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at this sweet sea otter swimming right up to the glass to greet visitors. Floating comfortably on its back with paws folded, it shares a magical moment connecting directly through the aquarium window.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1wt9iEHuIeNzX9nW9Ks4PuEddpYQaQRB9",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Friendly Beluga Smile).mp4",
+      "youtube_video_id": "HeFFuTAXEHw",
+      "youtube_url": "https://youtu.be/HeFFuTAXEHw",
+      "title": "Zoo Magic: Boy Meets Swinging Monkey",
+      "uploaded_at_utc": "2026-12-30T23:00:13Z",
+      "tags": [
+        "spider monkey",
+        "zoo animals",
+        "kids and animals",
+        "cute toddler",
+        "wildlife encounter",
+        "monkey swings",
+        "zoo trip",
+        "animal reaction",
+        "family fun",
+        "cute moments"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoovisit",
+        "#monkeys"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure childhood magic happens when this little boy locks eyes with a playful spider monkey. Swinging right up to the glass, the clever animal shares an unforgettable moment with its amazed new friend.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
