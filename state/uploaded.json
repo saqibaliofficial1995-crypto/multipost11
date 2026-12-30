@@ -903,6 +903,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at these gentle giants swimming right up to the glass. A curious mother and her little calf share an unforgettable moment of connection with a delighted visitor at the aquarium.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1CrGVk809nSlHkR7uFnrxBRLvG3c8sGSr": {
+      "drive_file_id": "1CrGVk809nSlHkR7uFnrxBRLvG3c8sGSr",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Cute Monkey Wave).mp4",
+      "youtube_video_id": "7D8fjXkHzPs",
+      "youtube_url": "https://youtu.be/7D8fjXkHzPs",
+      "title": "Sea Otter Greets Visitors at Aquarium Glass",
+      "uploaded_at_utc": "2026-12-30T13:14:14Z",
+      "tags": [
+        "sea otter",
+        "cute sea otter",
+        "aquarium animals",
+        "otter swimming",
+        "adorable animals",
+        "wildlife encounter",
+        "zoo animals",
+        "cute animals",
+        "otter paws",
+        "aquarium visit"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#seaotter",
+        "#cuteanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this sweet sea otter swimming right up to the glass to greet visitors. Floating comfortably on its back with paws folded, it shares a magical moment connecting directly through the aquarium window.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1808,6 +1836,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Look at these gentle giants swimming right up to the glass. A curious mother and her little calf share an unforgettable moment of connection with a delighted visitor at the aquarium.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1CrGVk809nSlHkR7uFnrxBRLvG3c8sGSr",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Cute Monkey Wave).mp4",
+      "youtube_video_id": "7D8fjXkHzPs",
+      "youtube_url": "https://youtu.be/7D8fjXkHzPs",
+      "title": "Sea Otter Greets Visitors at Aquarium Glass",
+      "uploaded_at_utc": "2026-12-30T13:14:14Z",
+      "tags": [
+        "sea otter",
+        "cute sea otter",
+        "aquarium animals",
+        "otter swimming",
+        "adorable animals",
+        "wildlife encounter",
+        "zoo animals",
+        "cute animals",
+        "otter paws",
+        "aquarium visit"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#seaotter",
+        "#cuteanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Look at this sweet sea otter swimming right up to the glass to greet visitors. Floating comfortably on its back with paws folded, it shares a magical moment connecting directly through the aquarium window.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
