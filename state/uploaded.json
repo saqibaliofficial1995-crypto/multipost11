@@ -987,6 +987,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This magnificent polar bear glides through the crystal clear water to inspect a curious visitor. Coming face to face with such a gentle giant creates a timeless moment of wonder and connection across the glass.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1O0KSy0R1BULx0RaJ8f0b3mqkvOjoNcOX": {
+      "drive_file_id": "1O0KSy0R1BULx0RaJ8f0b3mqkvOjoNcOX",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Majestic Predator Eye Contact).mp4",
+      "youtube_video_id": "7W0G5hDSvJQ",
+      "youtube_url": "https://youtu.be/7W0G5hDSvJQ",
+      "title": "Proboscis Monkey Stuns Little Girl at Zoo",
+      "uploaded_at_utc": "2026-12-31T22:53:19Z",
+      "tags": [
+        "proboscis monkey",
+        "zoo animals",
+        "kids and animals",
+        "funny animal encounters",
+        "cute toddler reaction",
+        "wildlife at zoo",
+        "monkey with big nose",
+        "animal interactions",
+        "kids at zoo",
+        "nature and kids"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#monkeys"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure amazement lights up her face as this unique proboscis monkey swings right up to the glass for a close encounter, showing off its wonderfully huge nose in a moment of pure wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1976,6 +2004,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "This magnificent polar bear glides through the crystal clear water to inspect a curious visitor. Coming face to face with such a gentle giant creates a timeless moment of wonder and connection across the glass.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1O0KSy0R1BULx0RaJ8f0b3mqkvOjoNcOX",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Majestic Predator Eye Contact).mp4",
+      "youtube_video_id": "7W0G5hDSvJQ",
+      "youtube_url": "https://youtu.be/7W0G5hDSvJQ",
+      "title": "Proboscis Monkey Stuns Little Girl at Zoo",
+      "uploaded_at_utc": "2026-12-31T22:53:19Z",
+      "tags": [
+        "proboscis monkey",
+        "zoo animals",
+        "kids and animals",
+        "funny animal encounters",
+        "cute toddler reaction",
+        "wildlife at zoo",
+        "monkey with big nose",
+        "animal interactions",
+        "kids at zoo",
+        "nature and kids"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#zoo",
+        "#monkeys"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Pure amazement lights up her face as this unique proboscis monkey swings right up to the glass for a close encounter, showing off its wonderfully huge nose in a moment of pure wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
