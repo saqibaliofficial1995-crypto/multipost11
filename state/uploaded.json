@@ -959,6 +959,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure childhood magic happens when this little boy locks eyes with a playful spider monkey. Swinging right up to the glass, the clever animal shares an unforgettable moment with its amazed new friend.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1B_ypCzwk8ktQ85FS9QtFMrzExdqTc0hk": {
+      "drive_file_id": "1B_ypCzwk8ktQ85FS9QtFMrzExdqTc0hk",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Breathtaking Ocean Life).mp4",
+      "youtube_video_id": "5VXtCujpqjA",
+      "youtube_url": "https://youtu.be/5VXtCujpqjA",
+      "title": "Polar bear meets an elderly man at the zoo",
+      "uploaded_at_utc": "2026-12-31T13:31:12Z",
+      "tags": [
+        "polar bear",
+        "zoo encounter",
+        "animals and humans",
+        "wildlife",
+        "cute animals",
+        "polar bear swimming",
+        "heartwarming moment",
+        "zoo animals",
+        "nature",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#polarbear",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This magnificent polar bear glides through the crystal clear water to inspect a curious visitor. Coming face to face with such a gentle giant creates a timeless moment of wonder and connection across the glass.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -1920,6 +1948,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure childhood magic happens when this little boy locks eyes with a playful spider monkey. Swinging right up to the glass, the clever animal shares an unforgettable moment with its amazed new friend.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1B_ypCzwk8ktQ85FS9QtFMrzExdqTc0hk",
+      "drive_file_name": "Intense Staredown With A Wild Zoo Animal (Breathtaking Ocean Life).mp4",
+      "youtube_video_id": "5VXtCujpqjA",
+      "youtube_url": "https://youtu.be/5VXtCujpqjA",
+      "title": "Polar bear meets an elderly man at the zoo",
+      "uploaded_at_utc": "2026-12-31T13:31:12Z",
+      "tags": [
+        "polar bear",
+        "zoo encounter",
+        "animals and humans",
+        "wildlife",
+        "cute animals",
+        "polar bear swimming",
+        "heartwarming moment",
+        "zoo animals",
+        "nature",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#polarbear",
+        "#wildlife"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "This magnificent polar bear glides through the crystal clear water to inspect a curious visitor. Coming face to face with such a gentle giant creates a timeless moment of wonder and connection across the glass.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
