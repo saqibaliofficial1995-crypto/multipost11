@@ -1044,6 +1044,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch how this curious penguin instantly responds to a friendly wave. Swimming straight up to the glass, it comes right over to say hello, turning a simple zoo visit into an unforgettable moment of pure joy.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1kMRzJMC8fPZwKztYfnvWooXNehwXYmJU": {
+      "drive_file_id": "1kMRzJMC8fPZwKztYfnvWooXNehwXYmJU",
+      "drive_file_name": "The Cutest Zoo Interaction Caught On Camera (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "hYQHJ-BemY8",
+      "youtube_url": "https://youtu.be/hYQHJ-BemY8",
+      "title": "Otters greet sweet grandmother at the aquarium",
+      "uploaded_at_utc": "2027-01-01T22:56:30Z",
+      "tags": [
+        "otters",
+        "aquarium",
+        "grandmother",
+        "cute animals",
+        "cute otters",
+        "wildlife encounter",
+        "heartwarming",
+        "zoo animals",
+        "elderly woman",
+        "animal interaction",
+        "sweet moments"
+      ],
+      "hashtags": [
+        "#otters",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch how these two curious otters swim right up to the glass to say hello. Their playful faces and sweet expressions completely light up this grandmother's day in the most heartwarming way imaginable.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -2090,6 +2119,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch how this curious penguin instantly responds to a friendly wave. Swimming straight up to the glass, it comes right over to say hello, turning a simple zoo visit into an unforgettable moment of pure joy.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1kMRzJMC8fPZwKztYfnvWooXNehwXYmJU",
+      "drive_file_name": "The Cutest Zoo Interaction Caught On Camera (Fascinating Glass Mirroring).mp4",
+      "youtube_video_id": "hYQHJ-BemY8",
+      "youtube_url": "https://youtu.be/hYQHJ-BemY8",
+      "title": "Otters greet sweet grandmother at the aquarium",
+      "uploaded_at_utc": "2027-01-01T22:56:30Z",
+      "tags": [
+        "otters",
+        "aquarium",
+        "grandmother",
+        "cute animals",
+        "cute otters",
+        "wildlife encounter",
+        "heartwarming",
+        "zoo animals",
+        "elderly woman",
+        "animal interaction",
+        "sweet moments"
+      ],
+      "hashtags": [
+        "#otters",
+        "#aquarium",
+        "#shorts"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch how these two curious otters swim right up to the glass to say hello. Their playful faces and sweet expressions completely light up this grandmother's day in the most heartwarming way imaginable.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
