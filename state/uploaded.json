@@ -1015,6 +1015,35 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure amazement lights up her face as this unique proboscis monkey swings right up to the glass for a close encounter, showing off its wonderfully huge nose in a moment of pure wonder.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "1HT5J15XlC_Ww0IaHpTBZvOtTAP0i5TK2": {
+      "drive_file_id": "1HT5J15XlC_Ww0IaHpTBZvOtTAP0i5TK2",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Heartwarming Grandma Greeting).mp4",
+      "youtube_video_id": "av7zqIhYVkA",
+      "youtube_url": "https://youtu.be/av7zqIhYVkA",
+      "title": "Penguin swims over to greet an elderly couple at the zoo",
+      "uploaded_at_utc": "2027-01-01T13:59:43Z",
+      "tags": [
+        "penguin",
+        "zoo encounter",
+        "cute animals",
+        "elderly couple",
+        "wildlife",
+        "animal behavior",
+        "zoo visit",
+        "penguin swimming",
+        "heartwarming",
+        "nature",
+        "animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#penguins",
+        "#cuteanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch how this curious penguin instantly responds to a friendly wave. Swimming straight up to the glass, it comes right over to say hello, turning a simple zoo visit into an unforgettable moment of pure joy.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -2032,6 +2061,35 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Pure amazement lights up her face as this unique proboscis monkey swings right up to the glass for a close encounter, showing off its wonderfully huge nose in a moment of pure wonder.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "1HT5J15XlC_Ww0IaHpTBZvOtTAP0i5TK2",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Heartwarming Grandma Greeting).mp4",
+      "youtube_video_id": "av7zqIhYVkA",
+      "youtube_url": "https://youtu.be/av7zqIhYVkA",
+      "title": "Penguin swims over to greet an elderly couple at the zoo",
+      "uploaded_at_utc": "2027-01-01T13:59:43Z",
+      "tags": [
+        "penguin",
+        "zoo encounter",
+        "cute animals",
+        "elderly couple",
+        "wildlife",
+        "animal behavior",
+        "zoo visit",
+        "penguin swimming",
+        "heartwarming",
+        "nature",
+        "animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#penguins",
+        "#cuteanimals"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "Watch how this curious penguin instantly responds to a friendly wave. Swimming straight up to the glass, it comes right over to say hello, turning a simple zoo visit into an unforgettable moment of pure joy.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
