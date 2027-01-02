@@ -1073,6 +1073,34 @@
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch how these two curious otters swim right up to the glass to say hello. Their playful faces and sweet expressions completely light up this grandmother's day in the most heartwarming way imaginable.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    "12oepqKC8IyKt1GHnnndMPw7G0YuOkmp2": {
+      "drive_file_id": "12oepqKC8IyKt1GHnnndMPw7G0YuOkmp2",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Playful Chimp Interaction).mp4",
+      "youtube_video_id": "4hvcQrUsLr4",
+      "youtube_url": "https://youtu.be/4hvcQrUsLr4",
+      "title": "Grandmother Greets Playful Gibbons at the Zoo",
+      "uploaded_at_utc": "2027-01-02T12:41:23Z",
+      "tags": [
+        "zoo animals",
+        "gibbon interaction",
+        "grandmother and animals",
+        "cute primates",
+        "wildlife encounter",
+        "zoo visit",
+        "adorable gibbons",
+        "family friendly wildlife",
+        "inter species connection",
+        "happy animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#gibbon",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "An elderly woman shares a sweet greeting with a curious gibbon swinging gracefully toward the glass, soon joined by a friend. Their gentle curiosity and playful movements create a heartwarming moment bridging two different worlds.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   },
   "history": [
@@ -2148,6 +2176,34 @@
       ],
       "model_used": "gemini-flash-lite-latest",
       "commentary_script": "Watch how these two curious otters swim right up to the glass to say hello. Their playful faces and sweet expressions completely light up this grandmother's day in the most heartwarming way imaginable.",
+      "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
+    },
+    {
+      "drive_file_id": "12oepqKC8IyKt1GHnnndMPw7G0YuOkmp2",
+      "drive_file_name": "Massive Wildlife Encounter Through Thick Zoo Glass (Playful Chimp Interaction).mp4",
+      "youtube_video_id": "4hvcQrUsLr4",
+      "youtube_url": "https://youtu.be/4hvcQrUsLr4",
+      "title": "Grandmother Greets Playful Gibbons at the Zoo",
+      "uploaded_at_utc": "2027-01-02T12:41:23Z",
+      "tags": [
+        "zoo animals",
+        "gibbon interaction",
+        "grandmother and animals",
+        "cute primates",
+        "wildlife encounter",
+        "zoo visit",
+        "adorable gibbons",
+        "family friendly wildlife",
+        "inter species connection",
+        "happy animals"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#gibbon",
+        "#zoo"
+      ],
+      "model_used": "gemini-flash-lite-latest",
+      "commentary_script": "An elderly woman shares a sweet greeting with a curious gibbon swinging gracefully toward the glass, soon joined by a friend. Their gentle curiosity and playful movements create a heartwarming moment bridging two different worlds.",
       "storytelling_voice": "gemini:gemini-2.5-flash-preview-tts:Aoede"
     }
   ]
